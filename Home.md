@@ -1,3 +1,6 @@
 # Parental Care Tracking
 
-## Page Details
+## Project Details
+### Milestones
+
+[Milestones](https://github.com/lastralab/ParentalCareTracking/milestones)
