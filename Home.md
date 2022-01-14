@@ -1,6 +1,6 @@
 <h1>Project Details</h1>
 <h2>Git Workflow</h2>
-<img src="https://user-images.githubusercontent.com/22894897/149584889-62cf5b3b-8cef-4f6d-8904-e779e2d94202.png"/>
+<img width="695" alt="git flow" src="https://user-images.githubusercontent.com/22894897/149587357-565d8162-e3ed-46d0-8a45-9a36c6dd1afd.png">
 <h2>Project</h2>
 Board: <a href="https://github.com/lastralab/ParentalCareTracking/projects/1?fullscreen=true">Issue tracking</a>
 
