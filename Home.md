@@ -1,6 +1,7 @@
-# Parental Care Tracking
+# Parental Care Tracking - Project Details
 
-## Project Details
+<h1>Project</h1>
+Board: <a href="https://github.com/lastralab/ParentalCareTracking/projects/1?fullscreen=true">Issue tracking</a>
 
 <h1>Labels</h1>
 <br>
