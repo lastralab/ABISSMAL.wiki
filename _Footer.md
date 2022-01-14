@@ -1,5 +1,3 @@
 Parental Care Tracking - Project
 
-Authors:
-Grace Smith-Vidaurre
-Tania Molina
+Authors: Grace Smith-Vidaurre & Tania Molina
