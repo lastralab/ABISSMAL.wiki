@@ -36,17 +36,17 @@ Side-mounted solder roller holder
 
    * Inductance: 770 uH
 
-   * Coil inner diameter: 38mm
+   * Coil inner diameter: 40.3098 mm
 
    * Coil length: 4 (see MakeTronica tutorial, this was the estimated mm between each pair of turns)
 
    * Wire gauge: 30
 
-The wire will need to be wrapped for at least 106 turns to make an antenna with the properties above. Update this number as needed after checking inductance with an inductance meter.
+The wire will need to be wrapped for at least 102 turns to make an antenna with the properties above. Update this number as needed after checking inductance with an inductance meter.
 
 2. Use the Scotch tape to secure the free end of the wire to the cylinder
 
-3. Place the spool of wire on the roller dispenser. Wind the free end of the wire around the cylinder 106 times
+3. Place the spool of wire on the roller dispenser. Wind the free end of the wire around the cylinder 102 times
 
 4. Tune the antenna by measuring inductance with the inductance meter. Don't take the antenna off the pipe yet. Add or remove turns as needed so that the inductance consistently falls within 770 ± 50 uH
 
