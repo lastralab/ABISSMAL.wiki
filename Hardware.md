@@ -12,7 +12,7 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
 ## Materials
 
-* 30 AWG enameled magnet wire. I used 8oz / 1606’ spools from Remington Industries (SKU 30SNSP.25)
+* Spool of 30 AWG enameled magnet wire. I used 8oz / 1606’ spools from Remington Industries (SKU 30SNSP.25)
 
 * Cylinder around which wire will be wrapped. The outer diameter of this cylinder will be the inner diameter of the loop antenna. I used a cylinder designed and 3D-printed by Tania. The cylinder's diameter is the inner diameter of the nest tunnel entrance, and it has a lip to stop the wire from slipping off (see 3D printer designs in the Wiki)
 
@@ -24,11 +24,17 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
 * Roller holder (toilet paper dispenser or roller holder on soldering station)
 
-* EM4102 PIT tags (Eccel Technology, I used bands with an inner diameter of 2.3mm for the zebra finches, SKU 411)
+* M4102 PIT tag (Eccel Technology bands with an inner diameter of 2.3mm for zebra finches, SKU 411)
 
-* TKTK - add info for lead wires and connectors to RFID reader, also any materials used to cover RFID antenna
+* Two 60 cm lengths of 24 AWG green/white stranded twisted pair hook-up wire (Jameco Electronics, SKU BX13-68251-GW)
 
-Side-mounted solder roller holder
+* Two 24-26 AWG crimp tins (Digikey 0874210000) (pretty sure these are at the field center right now)
+
+* One 3 rectangular connector (1.50mm)(Digikey 0874390300)
+
+
+TKTK - add info any materials used to cover RFID antenna. Plastidip? Or 3D-printed housing??
+
 
 ## Protocol
 
@@ -46,7 +52,7 @@ The wire will need to be wrapped for at least 102 turns to make an antenna with 
 
 2. Use the Scotch tape to secure the free end of the wire to the cylinder
 
-3. Place the spool of wire on the roller dispenser. Wind the free end of the wire around the cylinder 102 times
+3. Place the spool of wire on the roller dispenser. Wind the free end of the wire around the cylinder 102 times. I used the side-mounted solder roller holder on an X-Tronic soldering iron station
 
 4. Tune the antenna by measuring inductance with the inductance meter. Don't take the antenna off the pipe yet. Add or remove turns as needed so that the inductance consistently falls within 770 ± 50 uH
 
@@ -54,7 +60,13 @@ The wire will need to be wrapped for at least 102 turns to make an antenna with 
 
 6. Secure the coils with two strips of electrical tape
 
-7. Burn insulation off the two ends of the magnet wire
+7. Lightly strip off or burn off insulation on the two ends of the magnet wire
 
-8. Solder the magnet wire to two strips of 24 gauge wires. These will fit into the RFID reader
+8. Solder the magnet wire to two strips of 24 gauge wires
+
+9. Crimp leads into the 24–26-AWG terminals, then insert these terminals into the left and right slots of the 3-position 1.5mm connector (the middle slot will remain empty). This connector fits into the external antenna port on the RFID reader
+
+10. Decide how to protect antenna. PlastiDip like Mason recommended? Or 3D-printed housing that slides into the tunnel entrance? Also decide how to protect the soldered connections between the antenna and lead wires. Electrical tape? Heat-shrink tubing?
+
+11. Test the antenna by plugging the connector into the external antenna on the Raspberry Pi. Start the automated tracking software and pass a PIT tag over the antenna to see if the ID is printed to the log file or .csv. Also, the red light on the reader should turn to green when a tag is detected
 
