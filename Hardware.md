@@ -90,7 +90,7 @@ The wire will need to be wrapped for at least 102 turns to make an antenna with 
 
 Designing the cylinder:
 
-![IMG_3696](https://user-images.githubusercontent.com/13193023/149843928-590ab7e5-481f-4eb4-837e-6dc5926548be.JPG)
+<img src="https://user-images.githubusercontent.com/13193023/149843928-590ab7e5-481f-4eb4-837e-6dc5926548be.JPG" alt="Designing the cylinder" style="max-width:500px !important;"> 
 
 Printing the cylinder:
 ![IMG_3697](https://user-images.githubusercontent.com/13193023/149843925-d96119aa-ba11-47ac-b3cc-940b6eb61bc4.JPG)
