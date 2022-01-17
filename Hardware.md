@@ -2,11 +2,11 @@
 
 ## Literature and tutorials:
 
-* Mason Youngblood (2019) A Raspberry Pi-based, RFID-equipped birdfeeder
+* RFID perch antenna: Mason Youngblood (2019) A Raspberry Pi-based, RFID-equipped birdfeeder
 for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 25-32, DOI:
 10.1080/03078698.2019.1759908
 
-   * This protocol uses the same EM4102 PIT tags from Eccel Technology recommended by Mason. These PIT tags require RFID antenna inductance of 770 ± 50 microhenries (uH)
+   * We used the same EM4102 PIT tags from Eccel Technology recommended by Mason. These PIT tags require RFID antenna inductance of 770 ± 50 microhenries (uH), as well as the CognioT RFID reader. Mason's paper describes RFID perch antennas, but the same materials and similar methods can be used to make loop antennas.
 
 * [MakeTronica video tutorial](https://www.youtube.com/watch?v=MrDXfCmt4-U)
 
@@ -31,6 +31,10 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 * Two 24-26 AWG crimp tins (Digikey 0874210000) (pretty sure these are at the field center right now)
 
 * One 3 rectangular connector (1.50mm)(Digikey 0874390300)
+
+* 125kHz CognIoT RFID reader with 36 pins (can be purchased on [Tindie](https://www.tindie.com/products/CognIoT/125khz-rfid-reader-for-raspberry-pi/) or directly from the [CognIoT online store](https://cogniot.eu/wp/shop/)). You can contact CognIoT directly to order readers in bulk. Future versions of this RFID reader may be updated to fit on all 40 Rapsberry Pi 4 pins
+
+* Raspberry Pi 4  
 
 
 TKTK - add info any materials used to cover RFID antenna. Plastidip? Or 3D-printed housing??
