@@ -14,7 +14,7 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
 * Spool of 30 AWG enameled magnet wire. I used 8oz / 1606’ spools from Remington Industries (SKU 30SNSP.25)
 
-* Cylinder around which wire will be wrapped. The outer diameter of this cylinder will be the inner diameter of the loop antenna. I used a cylinder designed and 3D-printed by Tania. The cylinder's diameter is the inner diameter of the nest tunnel entrance, and it has a lip to stop the wire from slipping off (see 3D printer designs in the Wiki)
+* Cylinder around which wire will be wrapped. The outer diameter of this cylinder will be the inner diameter of the loop antenna. I used a cylinder designed and 3D-printed by Tania. The cylinder's diameter is the inner diameter of the nest tunnel entrance, and it has a lip to stop the wire from slipping off ([3D Designs - Print Ready](https://github.com/lastralab/ParentalCareTracking/wiki/Hardware#3d-designs-print-ready))
 
 * Inductance meter. I used a Proster LCR Meter LCR Multimeter (for measuring inductance, capacitance, resistance, Amazon AIN 5060492194040)
 
