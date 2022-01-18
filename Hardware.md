@@ -169,7 +169,7 @@ Testing steps:
 
 - Run gparted GUI by going to the home menu, then System tools, enter the pi user password
 
-- In the top right drop down menu I selected /dev/sda. I can see the mount point and label as "Seagate Portable Drive", not sure how to rename this. Right click on the nfts file system, select "Unmount" in the pop-up menu, then right click again and select "Label File System", changed label to "Box_01". This is a pending operation, so then I clicked the green check that popped up to apply all operations. Then I rebooted the Pi.
+- In the top right drop down menu I selected /dev/sda. I can see the mount point and label as "Seagate Portable Drive", not sure how to rename this. Right click on the nfts file system, select "Unmount" in the pop-up menu, then right click again and select "Label File System", changed label to "Box_01". This is a pending operation, so then I clicked the green check that popped up to apply all operations. Then I rebooted the Pi. The hard drive popped up with a new name. I created a test folder and copied a video into it without errors, so permissions and ownership should be ok for backups!
 
 
 - Check and test drive permissions and ownership?
