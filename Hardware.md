@@ -1,3 +1,47 @@
+# Building nest container
+
+## Materials
+
+* 3in diameter PVC pipe, TKTK in long 
+
+* Rounded 3in diameter PVC cap
+
+* 3D-printed roof
+
+* 1.5in diameter PVC pipe, TKTK in long 
+
+* Small hinges and screws (size range? TKTK)
+
+* Tools? TKTK 
+
+
+## Protocol
+
+* Nest chamber: 
+
+   * 3in diameter PVC pipe, TKTK in long 
+
+      * A 1.5in diameter hole should be drilled into one side. Tools used? TKTK
+
+      * On the opposite end of this . Tools used? TKTK
+
+   * Rounded 3in diameter PVC cap that slides over the bottom of the PVC pipe (where nest should be built) 
+
+   * 3D-printed roof that fits into the top end of the PVC pipe (TO DO)
+
+   * 1.5in diameter PVC pipe, TKTK in long (tunnel entrance)
+
+*  
+
+
+# Setting up and attaching devices used for parental care tracking
+
+## Materials
+
+
+## Protocol
+
+
 # Making a RFID loop antenna
 
 ## Literature and tutorials:
