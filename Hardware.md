@@ -145,4 +145,24 @@ The printed cylinder fits inside the PVC pipe used as the tunnel entrance:
 The magnet wire can be wrapped around the lower part of the cylinder. The outer lip of the cylinder will stop the wire from slipping off one end:
 ![IMG_3699](https://user-images.githubusercontent.com/13193023/149843917-96f34bb8-2f34-4657-baa8-00243cb985c6.JPG)
 
+# External hard drives
+
+Testing steps:
+
+- Created local branch PCT-33
+- Pulled remote changes for PCT-33
+- Ran Main.sh and collected some data from all 4 devices
+- Got box ID from helper.py
+- Plugged in external hard drive 
+- The hard drive is in NFTS format, so I installed NFTS support:
+    - sudo apt-get update
+    - sudo apt-get upgrade
+    - sudo apt-get install ntfs-3g
+- Got the volume label with sudo fdisk -l
+- Renamed the external hard drive with the box id using sudo e2label /dev/sda1 Box_01
+- Check and test drive permissions and ownership?
+- Changed hour and minute for backup to start in Backups.py
+- Ran Backups.py
+- Bugs? Fix If not, then test with Main.sh
+
 
