@@ -154,12 +154,24 @@ Testing steps:
 - Ran Main.sh and collected some data from all 4 devices
 - Got box ID from helper.py
 - Plugged in external hard drive 
+- Got the volume label with sudo fdisk -l
+- Renamed the external hard drive with the box id using sudo e2label /dev/sda1 Box_01, but this failed because of NFTS format
+
 - The hard drive is in NFTS format, so I installed NFTS support:
     - sudo apt-get update
     - sudo apt-get upgrade
     - sudo apt-get install ntfs-3g
-- Got the volume label with sudo fdisk -l
-- Renamed the external hard drive with the box id using sudo e2label /dev/sda1 Box_01
+
+- The most recent version of nfts-3g was already installed. Need a disk utility to try renaming the hard drive and setting permissions, so I installed gparted:
+
+   - sudo apt-get install gparted
+   - I tried running gparted using startx in the Terminal, the Pi restarted
+
+- Run gparted GUI by going to the home menu, then System tools, enter the pi user password
+
+- In the top right drop down menu I selected /dev/sda. I can see the mount point and label as "Seagate Portable Drive", not sure how to rename this. Right click on the nfts file system, select "Unmount" in the pop-up menu, then right click again and select "Label File System", changed label to "Box_01". This is a pending operation, so then I clicked the green check that popped up to apply all operations. Then I rebooted the Pi.
+
+
 - Check and test drive permissions and ownership?
 - Changed hour and minute for backup to start in Backups.py
 - Ran Backups.py
