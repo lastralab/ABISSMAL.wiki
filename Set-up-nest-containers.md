@@ -106,7 +106,7 @@ Solder wires to proto PCB board for more stable connections, place into robust h
 *  
 
 
-# Assemble parental care tracking devices on nest container
+# Assemble RPi, tracking devices, and nest container
 
 ## Materials
 
