@@ -1,4 +1,4 @@
-# Set up Raspberry Pi
+# 1. Set up Raspberry Pi
 
 ## Materials
 
@@ -9,7 +9,7 @@ TKTK
 TKTK Need to include software setup, changes necessary to run RFID reader, cloning local version of this repo, updating arguments in specific files (time to pause camera or do backups, box ids, email?? etc), WiFi connection
 
 
-# Prepare external hard drives
+# 2. Prepare external hard drives
 
 ## Materials
 
@@ -57,7 +57,7 @@ Reboot the Pi.
 9. Test the hard drive ownership and permissions by creating a test folder and copying a file into it. If you get error messages then check out Linux forums for how to reset hard drive permissions and ownership
 
 
-# Connect tracking devices to the Raspberry Pi
+# 3. Connect tracking devices to the Raspberry Pi
 
 ## Materials
 
@@ -70,7 +70,7 @@ Test code by running Main.sh and checking log
 Solder wires to proto PCB board for more stable connections, place into robust housing
 
 
-# Build nest container
+# 4. Build nest container
 
 ## Materials
 
@@ -106,7 +106,7 @@ Solder wires to proto PCB board for more stable connections, place into robust h
 *  
 
 
-# Assemble RPi, tracking devices, and nest container
+# 5. Assemble RPi, tracking devices, and nest container
 
 ## Materials
 
