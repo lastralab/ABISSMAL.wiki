@@ -26,7 +26,7 @@
 
 
 
-TKTK Need to include software setup, changes necessary to run RFID reader, cloning local version of this repo, updating arguments in specific files (time to pause camera or do backups, box ids, email?? etc), WiFi connection
+TKTK Need to include software setup, changes necessary to run RFID reader, cloning local version of this repo, updating arguments in specific files (time to pause camera or do backups, box ids, email?? etc), WiFi connection, ssh connection
 
 
 # 2. Prepare external hard drives
