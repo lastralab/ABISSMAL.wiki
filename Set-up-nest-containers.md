@@ -59,6 +59,12 @@ Reboot the Pi.
 
 # Connect tracking devices to the Raspberry Pi
 
+## Materials
+
+TKTK
+
+## Methods
+
 TKTK breadboard and test connections with multimeter
 Test code by running Main.sh and checking log
 Solder wires to proto PCB board for more stable connections, place into robust housing
