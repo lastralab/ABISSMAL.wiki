@@ -1,4 +1,64 @@
-# Building nest container
+# Set up Raspberry Pi for parental care tracking
+
+TKTK Need to include software setup, changes necessary to run RFID reader, cloning local version of this repo, updating arguments in specific files (time to pause camera or do backups, box ids, email?? etc), WiFi connection
+
+
+# Prepare external hard drives
+
+## Materials
+
+- One external hard drive per Raspberry Pi. We used Seagate 1Tb external hard drives
+
+- Raspberry Pi computers 
+
+## Protocol
+
+1. Turn on the Pi, then plug the external hard drive into one of the USB 3.0 ports
+
+2. Remove the following folders and files inside the hard drive:
+
+   - Start_Here_Mac.app
+   - Start_Here_Win.exe
+   - Autorun.inf
+
+3. Get the volume label by running `sudo fdisk -l` in the terminal. The volume label should correspond to a hard drive with 900Gb - 1Tb of storage space, such as "/dev/sda1"
+
+4. Check out the volume format. If the drive is in NFTS format (as are the Seagate hard drives), then make sure that the most recent version of NFTS support is installed on the Pi:
+
+    `sudo apt-get update`
+    `sudo apt-get upgrade`
+    `sudo apt-get install ntfs-3g`
+
+5. Install a disk utility to change the name of the external hard drive. Disk utilities can also be used to reformat hard drives, but make sure any data you have on them is backed up first. Install gparted:
+
+   `sudo apt-get install gparted`
+ 
+Reboot the Pi.
+
+6. When the Pi restarts, open gparted by going to the home menu, then System Tools, and enter the pi user password when prompted
+
+7. Select the correct volume label from the top right drop down menu. The volume label is from the fdisk -l command above (like "/dev/sda").
+
+8. Relabel the external hard drive:
+
+   * Right-click on the image of the nfts file system
+   * Select "Unmount" in the pop-up menu
+   * Right-click again and select "Label File System"
+   * Type in the new name you'd like to assign to the hard drive. We named hard drives by recording boxes or chambers (e.g. "Box_01")
+   * Click the green check that pops up to apply all operations
+   * Reboot the Pi
+
+9. Test the hard drive ownership and permissions by creating a test folder and copying a file into it. If you get error messages then check out Linux forums for how to reset hard drive permissions and ownership
+
+
+# Connect tracking devices to the Raspberry Pi
+
+TKTK breadboard and test connections with multimeter
+Test code by running Main.sh and checking log
+Solder wires to proto PCB board for more stable connections, place into robust housing
+
+
+# Build nest container
 
 ## Materials
 
@@ -34,17 +94,23 @@
 *  
 
 
-# Setting up and attaching devices used for parental care tracking
+# Assemble parental care tracking devices on nest container
 
 ## Materials
 
+TKTK
 
 ## Protocol
 
+TKTK
 
-# Making a RFID loop antenna
 
-## Literature and tutorials:
+
+# Additional protocols:
+
+## Making a RFID loop antenna
+
+### Literature and tutorials:
 
 * RFID perch antenna: Mason Youngblood (2019) A Raspberry Pi-based, RFID-equipped birdfeeder
 for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 25-32, DOI:
@@ -54,7 +120,7 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
 * [MakeTronica video tutorial](https://www.youtube.com/watch?v=MrDXfCmt4-U)
 
-## Materials
+### Materials
 
 * Spool of 30 AWG enameled magnet wire. I used 8oz / 1606’ spools from Remington Industries (SKU 30SNSP.25)
 
@@ -88,7 +154,7 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 TKTK - add info any materials used to cover RFID antenna. Plastidip? Or 3D-printed housing??
 
 
-## Protocol
+### Protocol
 
 1. Use the [circuits.dk calculator](http://www.circuits.dk/calculator_multi_layer_aircore.htm) to calculate how the number of turns will be needed to make the antenna
 
@@ -145,50 +211,4 @@ The printed cylinder fits inside the PVC pipe used as the tunnel entrance:
 The magnet wire can be wrapped around the lower part of the cylinder. The outer lip of the cylinder will stop the wire from slipping off one end:
 ![IMG_3699](https://user-images.githubusercontent.com/13193023/149843917-96f34bb8-2f34-4657-baa8-00243cb985c6.JPG)
 
-# Setting up external hard drives
 
-## Materials
-
-- One external hard drive per Raspberry Pi. We are using Seagate 1Tb external hard drives
-
-- Raspberry Pi computers 
-
-## Protocol
-
-1. Turn on the Pi, then plug the external hard drive into one of the USB 3.0 ports
-
-2. Remove the following folders and files inside the hard drive:
-
-   - Start_Here_Mac.app
-   - Start_Here_Win.exe
-   - Autorun.inf
-
-
-3. Get the volume label by running `sudo fdisk -l` in the terminal. The volume label should correspond to a hard drive with 900Gb - 1Tb of storage space, such as "/dev/sda1"
-
-4. Check out the volume format. If the drive is in NFTS format (as are the Seagate hard drives), then make sure that the most recent version of NFTS support is installed on the Pi:
-
-    `sudo apt-get update`
-    `sudo apt-get upgrade`
-    `sudo apt-get install ntfs-3g`
-
-5. Install a disk utility to change the name of the external hard drive. Disk utilities can also be used to reformat hard drives, but make sure any data you have on them is backed up first. Install gparted:
-
-   `sudo apt-get install gparted`
- 
-Reboot the Pi.
-
-6. When the Pi restarts, open gparted by going to the home menu, then System Tools, and enter the pi user password when prompted
-
-7. Select the correct volume label from the top right drop down menu. The volume label is from the fdisk -l command above (like "/dev/sda").
-
-8. Relabel the external hard drive:
-
-   * Right-click on the image of the nfts file system
-   * Select "Unmount" in the pop-up menu
-   * Right-click again and select "Label File System"
-   * Type in the new name you'd like to assign to the hard drive. We named hard drives by recording boxes or chambers (e.g. "Box_01")
-   * Click the green check that pops up to apply all operations
-   * Reboot the Pi
-
-9. Test the hard drive ownership and permissions by creating a test folder and copying a file into it. If you get error messages then check out Linux forums for how to reset hard drive permissions and ownership
