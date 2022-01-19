@@ -1,4 +1,4 @@
-<h1>Project Details</h1>
+<h1>Github Project Overview</h1>
 <h2>Git Workflow</h2>
 <img width="708" alt="git flow" src="https://user-images.githubusercontent.com/22894897/149588329-a7dd204a-2201-47bf-a428-dfd0a7c912ad.png">
 <h2>Project</h2>
