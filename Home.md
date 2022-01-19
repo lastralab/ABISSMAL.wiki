@@ -8,6 +8,6 @@
 <br>
 <h3>Milestones</h3>
 <br>
-<a href="https://github.com/lastralab/ParentalCareTracking/milestones"><img width="1178" alt="milestones" src="https://user-images.githubusercontent.com/22894897/149578204-39653829-56c0-4cdc-a598-e942079283a4.png"></a>
+<a href="https://github.com/lastralab/ParentalCareTracking/milestones"><img width="1153" alt="milestones" src="https://user-images.githubusercontent.com/22894897/150058721-b1bc41df-4016-4559-9ca2-f871ee2b6102.png"></a>
 <br>
 
