@@ -145,17 +145,21 @@ The printed cylinder fits inside the PVC pipe used as the tunnel entrance:
 The magnet wire can be wrapped around the lower part of the cylinder. The outer lip of the cylinder will stop the wire from slipping off one end:
 ![IMG_3699](https://user-images.githubusercontent.com/13193023/149843917-96f34bb8-2f34-4657-baa8-00243cb985c6.JPG)
 
-# External hard drives
+# Setting up external hard drives
 
-Testing steps:
+## Materials
 
-- Created local branch PCT-33
-- Pulled remote changes for PCT-33
-- Ran Main.sh and collected some data from all 4 devices
-- Got box ID from helper.py
-- Plugged in external hard drive 
-- Got the volume label with sudo fdisk -l
-- Renamed the external hard drive with the box id using sudo e2label /dev/sda1 Box_01, but this failed because of NFTS format
+- One external hard drive per Raspberry Pi. We are using Seagate 1Tb external hard drives
+
+- Raspberry Pi computers 
+
+## Protocol
+
+1. Plug external hard drive into one of the USB 3.0 ports on the Pi
+
+2. Get the volume label by running `sudo fdisk -l` in the terminal. The volume label should correspond to a hard drive with 900Gb - 1Tb of storage space, such as "/dev/sda1"
+
+3. Ensure that the most recent version of NFTS
 
 - The hard drive is in NFTS format, so I installed NFTS support:
     - sudo apt-get update
