@@ -2,9 +2,29 @@
 
 ## Materials
 
-TKTK
+* Raspberry Pi 4 (we used 2 or 4Gb)
+
+* Power supply
+
+* Raspberry Pi SD card (we used TKTK)
+
+* SD card adapter (unless you have a laptop with a built-in port)
+
+* Computer monitor or display 
+
+* mini HDMI to HDMI cable
+
+* USB mouse
+
+* USB keyboard
 
 ## Methods
+
+1. Format the SD card on another computer??
+
+2. Connect the USB mouse and keyboard as well as the display (via the HDMI to mini HDMI cable). Connect the power supply to turn on the Pi
+
+
 
 TKTK Need to include software setup, changes necessary to run RFID reader, cloning local version of this repo, updating arguments in specific files (time to pause camera or do backups, box ids, email?? etc), WiFi connection
 
