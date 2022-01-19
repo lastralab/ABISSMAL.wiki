@@ -6,7 +6,7 @@ Board: <a href="https://github.com/lastralab/ParentalCareTracking/projects/1?ful
 
 <h3>Labels</h3>
 <br>
-<img width="568" alt="labels" src="https://user-images.githubusercontent.com/22894897/149578209-1b914f3d-27a6-451b-83f0-2007e8941f02.png">
+<img width="782" alt="Screen Shot 2022-01-18 at 10 16 57 PM" src="https://user-images.githubusercontent.com/22894897/150057584-f1933f65-a38d-4205-ab66-d092231f84c7.png">
 <br>
 Section: <a href="https://github.com/lastralab/ParentalCareTracking/labels">Labels</a>
 <br>
