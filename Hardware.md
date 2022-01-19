@@ -155,35 +155,40 @@ The magnet wire can be wrapped around the lower part of the cylinder. The outer 
 
 ## Protocol
 
-1. Plug external hard drive into one of the USB 3.0 ports on the Pi
+1. Turn on the Pi, then plug the external hard drive into one of the USB 3.0 ports
 
-2. Get the volume label by running `sudo fdisk -l` in the terminal. The volume label should correspond to a hard drive with 900Gb - 1Tb of storage space, such as "/dev/sda1"
-
-3. Ensure that the most recent version of NFTS
-
-- The hard drive is in NFTS format, so I installed NFTS support:
-    - sudo apt-get update
-    - sudo apt-get upgrade
-    - sudo apt-get install ntfs-3g
-
-- The most recent version of nfts-3g was already installed. Need a disk utility to try renaming the hard drive and setting permissions, so I installed gparted:
-
-   - sudo apt-get install gparted
-   - I tried running gparted using startx in the Terminal, the Pi restarted
-
-- Run gparted GUI by going to the home menu, then System tools, enter the pi user password
-
-- In the top right drop down menu I selected /dev/sda. I can see the mount point and label as "Seagate Portable Drive", not sure how to rename this. Right click on the nfts file system, select "Unmount" in the pop-up menu, then right click again and select "Label File System", changed label to "Box_01". This is a pending operation, so then I clicked the green check that popped up to apply all operations. Then I rebooted the Pi. The hard drive popped up with a new name. I created a test folder and copied a video into it without errors, so permissions and ownership should be ok for backups!
-
-- Removed the following folders and files inside the hard drive:
+2. Remove the following folders and files inside the hard drive:
 
    - Start_Here_Mac.app
    - Start_Here_Win.exe
    - Autorun.inf
 
-- Check and test drive permissions and ownership?
-- Changed hour and minute for backup to start in Backups.py
-- Ran Backups.py
-- Bugs? Fix If not, then test with Main.sh
 
+3. Get the volume label by running `sudo fdisk -l` in the terminal. The volume label should correspond to a hard drive with 900Gb - 1Tb of storage space, such as "/dev/sda1"
 
+4. Check out the volume format. If the drive is in NFTS format (as are the Seagate hard drives), then make sure that the most recent version of NFTS support is installed on the Pi:
+
+    `sudo apt-get update`
+    `sudo apt-get upgrade`
+    `sudo apt-get install ntfs-3g`
+
+5. Install a disk utility to change the name of the external hard drive. Disk utilities can also be used to reformat hard drives, but make sure any data you have on them is backed up first. Install gparted:
+
+   `sudo apt-get install gparted`
+ 
+Reboot the Pi.
+
+6. When the Pi restarts, open gparted by going to the home menu, then System Tools, and enter the pi user password when prompted
+
+7. Select the correct volume label from the top right drop down menu. The volume label is from the fdisk -l command above (like "/dev/sda").
+
+8. Relabel the external hard drive:
+
+   * Right-click on the image of the nfts file system
+   * Select "Unmount" in the pop-up menu
+   * Right-click again and select "Label File System"
+   * Type in the new name you'd like to assign to the hard drive. We named hard drives by recording boxes or chambers (e.g. "Box_01")
+   * Click the green check that pops up to apply all operations
+   * Reboot the Pi
+
+9. Test the hard drive ownership and permissions by creating a test folder and copying a file into it. If you get error messages then check out Linux forums for how to reset hard drive permissions and ownership
