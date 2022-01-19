@@ -1,4 +1,10 @@
-# Set up Raspberry Pi for parental care tracking
+# Set up Raspberry Pi
+
+## Materials
+
+TKTK
+
+## Methods
 
 TKTK Need to include software setup, changes necessary to run RFID reader, cloning local version of this repo, updating arguments in specific files (time to pause camera or do backups, box ids, email?? etc), WiFi connection
 
@@ -11,7 +17,7 @@ TKTK Need to include software setup, changes necessary to run RFID reader, cloni
 
 - Raspberry Pi computers 
 
-## Protocol
+## Methods
 
 1. Turn on the Pi, then plug the external hard drive into one of the USB 3.0 ports
 
@@ -75,7 +81,7 @@ Solder wires to proto PCB board for more stable connections, place into robust h
 * Tools? TKTK 
 
 
-## Protocol
+## Methods
 
 * Nest chamber: 
 
@@ -100,7 +106,7 @@ Solder wires to proto PCB board for more stable connections, place into robust h
 
 TKTK
 
-## Protocol
+## Methods
 
 TKTK
 
@@ -108,7 +114,7 @@ TKTK
 
 # Additional protocols:
 
-## Making a RFID loop antenna
+## Make a RFID loop antenna
 
 ### Literature and tutorials:
 
@@ -154,7 +160,7 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 TKTK - add info any materials used to cover RFID antenna. Plastidip? Or 3D-printed housing??
 
 
-### Protocol
+### Methods
 
 1. Use the [circuits.dk calculator](http://www.circuits.dk/calculator_multi_layer_aircore.htm) to calculate how the number of turns will be needed to make the antenna
 
