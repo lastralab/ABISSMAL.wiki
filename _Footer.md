@@ -1,6 +1,9 @@
 <br>
 Parental Care Tracking
+<br>
+
 ***
+
 * <a href="https://github.com/lastralab/ParentalCareTracking/wiki">Github Project Overview</a><br>
 * <a href="https://github.com/lastralab/ParentalCareTracking/wiki/Set-up-parental-care-tracking-system">Raspberry Pi Setup</a><br>
 * <a href="https://github.com/lastralab/ParentalCareTracking/wiki/Installation">PCT - Installation</a><br>
