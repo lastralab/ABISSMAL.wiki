@@ -1,3 +1,4 @@
+<br>
 Parental Care Tracking
 ***
 * <a href="https://github.com/lastralab/ParentalCareTracking/wiki">Github Project Overview</a><br>
