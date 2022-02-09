@@ -1,4 +1,4 @@
-# Installing Parental Care Tracking in a Raspberry Pi
+# Parental Care Tracking installation for Raspberry Pi
 
 Before proceeding with the installation, you should configure your email and the raspberry pi for external access.
 
