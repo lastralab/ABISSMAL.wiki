@@ -1,5 +1,5 @@
 <h1>Project Overview</h1>
-[Parental Care Tracking - Project Board](https://github.com/lastralab/ParentalCareTracking/projects/1?fullscreen=true)
+[Parental Care Tracking - Project Board|https://github.com/lastralab/ParentalCareTracking/projects/1?fullscreen=true]
 <h2>Git Workflow</h2>
 <a href="https://github.com/lastralab/ParentalCareTracking/projects/1?fullscreen=true"><img width="763" alt="git flow" src="https://user-images.githubusercontent.com/22894897/150058257-d3c12516-95c2-45c8-b1d3-2591c44f5616.png"></a>
 <br>
