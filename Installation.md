@@ -48,7 +48,7 @@ Authorize access to your Google account (extracted from https://kb.synology.com/
          SRM access.
       2. If SRM cannot sign in to your Google account, please make sure that you have enabled **Less secure app access** in advance. If not, please go to your [Google account](https://account.google.com/) to enable it. Then, go back to **Control Panel** to fill the **Password** field under **Authentication required** before clicking  **Apply** .
 
-<h2>Installation</h2>
+<h2>Installation Overview</h2>
 
 1. Run `sudo apt-get install git` in your RaspberryPi.
 2. Go to desired directory to download this project.
@@ -59,7 +59,7 @@ Authorize access to your Google account (extracted from https://kb.synology.com/
    2. Enter your password (we recommend to set a password for your raspberry pi)
    3. Insert information accordingly
 
-### Installation Overview
+### Installation Details
 
 The file run_install.sh will install all the packages you need to run our modules and will ask you for some information to setup the email service and ssh access:
 
