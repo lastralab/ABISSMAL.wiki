@@ -9,8 +9,9 @@
 <h3>Project Milestones</h3>
 <br>
 <a href="https://github.com/lastralab/ParentalCareTracking/milestones">
-<img width="956" alt="milestones 1-2" src="https://user-images.githubusercontent.com/22894897/150059005-848fa8a9-b55f-44d8-8944-a5af9445298f.png">
-<img width="955" alt="milestones 3-4" src="https://user-images.githubusercontent.com/22894897/150059022-49786bb8-5728-4592-8bf2-0848afb1ff9d.png">
+
+<img width="1189" alt="milestones" src="https://user-images.githubusercontent.com/22894897/154558994-b1874e4e-aca1-46f2-9654-045c993c1b75.png">
+
 </a>
 <br>
 
