@@ -123,7 +123,7 @@ Remote Access Setup - SSH
   - > ssh pi@{hostname}
    
 
-Troubleshooting</h2>
+<h2>Troubleshooting</h2>
 
 LED still ON after detaching all screens</h3>
 
