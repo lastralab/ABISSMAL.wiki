@@ -74,7 +74,7 @@ The file run_install.sh will install all the packages you need to run our module
 
 This means that if you already set up what it's asking, you can press Enter to skip.
 
-SSMTP Configuration
+<h2>SSMTP Configuration</h2>
 
 1. Enter the email address to send emails from (gmail)
 
@@ -100,8 +100,7 @@ After entering these items, the RaspberryPi will auto-restart in 5 seconds.
 
 ---
 
-
-Remote Access Setup - SSH
+<h2>Remote Access Setup - SSH</h2>
 
 - Change Raspberry Pi default password to avoid unwanted users
 - Write all passwords in a safe place
