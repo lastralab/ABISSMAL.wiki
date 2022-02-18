@@ -1,7 +1,6 @@
 # Parental Care Tracking installation for Raspberry Pi
 
-![Data Flow Sketch](https://user-images.githubusercontent.com/22894897/153309375-dc35050c-4e4a-418f-b163-6863e58d3b91.png)
-
+![TM3_DataFlow_Diagram](https://user-images.githubusercontent.com/22894897/154729027-37bd6c01-7db3-4528-8d03-09023e38c728.png)
 Before proceeding with the installation, you should configure your email and the raspberry pi for external access.
 
 ### SSH Enable - Raspberry Pi 
