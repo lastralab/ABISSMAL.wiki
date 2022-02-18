@@ -1,4 +1,4 @@
-# Parental Care Tracking installation for Raspberry Pi
+# Parental Care Tracking - Installation for Raspberry Pi
 
 ![TM3_DataFlow_Diagram](https://user-images.githubusercontent.com/22894897/154729027-37bd6c01-7db3-4528-8d03-09023e38c728.png)
 Before proceeding with the installation, you should configure your email and the raspberry pi for external access.
