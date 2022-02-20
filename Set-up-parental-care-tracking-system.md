@@ -202,7 +202,7 @@ TKTK - add info any materials used to cover RFID antenna. Plastidip? Or 3D-print
 
 The wire will need to be wrapped for at least 102 turns to make an antenna with the properties above. Update this number as needed after checking inductance with an inductance meter.
 
-2. Use the Scotch tape to secure the free end of the wire to the cylinder
+2. Use the Scotch tape to secure the free end of the wire to the cylinder, hot glue is better. Leave a ~6in long end
 
 3. Place the spool of wire on the roller dispenser. Wind the free end of the wire around the cylinder 102 times. I used the side-mounted solder roller holder on an X-Tronic soldering iron station. Upon reaching the total number of turns, unwind an extra length of wire from the spool that is long enough to add 5 - 10 more turns, and cut the wire with wire cutters
 
@@ -210,9 +210,12 @@ The wire will need to be wrapped for at least 102 turns to make an antenna with 
 
 4. Check the inductance of the antenna by measuring inductance with the inductance meter. Set the Proster LCR inductance to 2mH, connect the positive and negative leads to the ends of the antennna, and check the reading in mH. Don't take the antenna off the pipe yet. Add or remove turns as needed so that the inductance consistently falls within 770 ± 50 uH
 
-   * I made one antenna with about 102 tight turns and got inductance readings of 720 - 727 uH, the minimum end of the range
+   * I made one antenna with about 102 tight turns and got inductance readings of 720 - 727 uH, the minimum end of the range. Later I did 120 looser turns around the inner cylinder of the cap that Tania printed, and got inductance of 782 uH. This antenna was wider than my previous tries, but I didn't have to slide it from the bobbin to this cap
    
    * If the wire comes loose from the cylinder or the antenna needs to be wrapped again, the wire can be wrapped around another cylindrical object (like a pencil) before rewrapping the antenna. Careful with tangles and knots in the wire, keep it as smooth as possible while rewrapping
+
+   * Used hot glue to secure the end of the antenna, leaving a ~6 in end 
+
 
 
 5. When finished with tuning, slide the antenna off the pipe without letting it uncoil
