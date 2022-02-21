@@ -233,7 +233,7 @@ The wire will need to be wrapped for at least 102 turns to make an antenna with 
 11. Test the antenna by plugging the connector into the external antenna on the Raspberry Pi. Start the automated tracking software and pass a PIT tag over the antenna to see if the ID is printed to the log file or .csv. Also, the red light on the reader should turn to green when a tag is detected
 
 ## 3D designs (Print-ready)
-[Nest entrance inverted model - Antenna](https://github.com/lastralab/ParentalCareTracking/blob/staging/3D/CE5_nest_entrance_inverted.gcode): This is a cylinder used for wrapping wire to create loop antennas of the same diameter as the inner diameter of the nest tunnel entrance (approximately 40.31mm).
+[Nest entrance inverted model - Antenna](https://github.com/lastralab/ParentalCareTracking/blob/staging/3D/nest_entrance_inverted.stl): This is a cylinder used for wrapping wire to create loop antennas of the same diameter as the inner diameter of the nest tunnel entrance (approximately 40.31mm).
 
 Designing the cylinder:
 
