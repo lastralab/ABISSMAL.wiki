@@ -20,32 +20,11 @@ Authorize access to your Google account (extracted from https://kb.synology.com/
 2. Go to **Security** >  **Less secure app access** . Click  **Turn on access** .[^1^](https://kb.synology.com/en-global/SRM/tutorial/How_to_use_Gmail_SMTP_server_to_send_emails_for_SRM#x_anchor_id5)
    ![](https://kb.synology.com/_images/autogen/How_to_use_Gmail_SMTP_server_to_send_emails_for_SRM/1.png)![](https://kb.synology.com/_images/autogen/How_to_use_Gmail_SMTP_server_to_send_emails_for_SRM/2.png)
 
-   ### Set up Gmail SMTP server
-
-   1. Sign in to your SRM and go to **Control Panel** > **Notification** >  **Email** .
-   2. Tick the **Enable email notifications** checkbox.
-   3. Change **Service Provider** from **Gmail** to  **Custom SMTP server** .
-   4. To connect to Gmail SMTP Server, please fill in the required fields according to the details below:
-
-      * **SMTP Server** : smtp.gmail.com.
-      * **SMTP Port** : 587
-      * **Authentication required** : Tick the checkbox.
-        * **Username** : Enter your Gmail address.
-        * **Password** : Enter your Google account password.
-          If you have enabled two-step verification (a.k.a., two-factor
-          authentication) for your Google account, refer to [this article](https://support.google.com/mail/answer/185833?hl=) to generate an application password.
-      * **Security connection (SSL/TLS) is required** : Tick the checkbox.
-        * **Sender name** : Enter a desired name.
-        * **Sender email** : Enter your Gmail address. Please note that if the **Sender email** differs from the **Username** above, your emails may be marked as spam.
-   5. Click **Apply** to let SRM log in to your Google account.[^2^](https://kb.synology.com/en-global/SRM/tutorial/How_to_use_Gmail_SMTP_server_to_send_emails_for_SRM#x_anchor_id6)
-   6. You can click **Send a test email** to check if your settings are correct.
-
-      Notes:
+   Notes:
 
       1. Less secure app access is not available for accounts with 2-step verification
          enabled. Such accounts need an application-specific password to grant
-         SRM access.
-      2. If SRM cannot sign in to your Google account, please make sure that you have enabled **Less secure app access** in advance. If not, please go to your [Google account](https://account.google.com/) to enable it. Then, go back to **Control Panel** to fill the **Password** field under **Authentication required** before clicking  **Apply** .
+         access.
 
 <h2>Installation Overview</h2>
 
