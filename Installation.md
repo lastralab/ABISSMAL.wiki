@@ -123,9 +123,13 @@ Remote Access Setup - SSH
 
 <h2>Troubleshooting</h2>
 
-LED still ON after detaching all screens</h3>
+<h3>LED still ON after detaching all screens</h3>
 
 - Open terminal in root folder, run:
   - > screen -r irbb
     >
   - Ctrl + C
+
+<h3>Searching logs</h3>
+- Run `$ grep -nir "ERROR" /home/pi/log/` to find errors
+- Use specific strings to search in "" (examples: "Video recording", "Temperature", etc) 
