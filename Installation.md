@@ -134,3 +134,4 @@ Remote Access Setup - SSH
 
 * Run `$ grep -nir "ERROR" /home/pi/log/` to find errors
 * Use specific strings to search in "" (examples: "Video recording", "Temperature", etc) 
+<img width="689" alt="grep" src="https://user-images.githubusercontent.com/22894897/154987819-703610fe-1a7d-4407-a85c-dc9c7d6a0e96.png">
