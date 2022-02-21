@@ -130,6 +130,7 @@ Remote Access Setup - SSH
     >
   - Ctrl + C
 
-<h3>Searching logs</h3>
-- Run `$ grep -nir "ERROR" /home/pi/log/` to find errors
-- Use specific strings to search in "" (examples: "Video recording", "Temperature", etc) 
+### Searching logs
+
+* Run `$ grep -nir "ERROR" /home/pi/log/` to find errors
+* Use specific strings to search in "" (examples: "Video recording", "Temperature", etc) 
