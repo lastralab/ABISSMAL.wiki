@@ -150,31 +150,39 @@ TKTK
 for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 25-32, DOI:
 10.1080/03078698.2019.1759908
 
-   * We used the same EM4102 PIT tags from Eccel Technology recommended by Mason. These PIT tags require RFID antenna inductance of 770 ± 50 microhenries (uH), as well as the CognioT RFID reader. Mason's paper describes RFID perch antennas, but the same materials and similar methods can be used to make loop antennas.
+   * We used the same EM4102 PIT tags from Eccel Technology recommended by Mason. These PIT tags require RFID antenna inductance of 770 ± 50 microhenries (uH), as well as the CognioT RFID reader. Mason's paper describes RFID perch antennas, and most of these materials and similar methods can be used to make loop antennas
 
 * [MakeTronica video tutorial](https://www.youtube.com/watch?v=MrDXfCmt4-U)
 
 ### Materials
 
-* Spool of 30 AWG enameled magnet wire. I used 8oz / 1606’ spools from Remington Industries (SKU 30SNSP.25)
+* Spool of 30 AWG enameled magnet wire. I used 8oz / 1606ft spools from Remington Industries (SKU 30SNSP.25)
 
-* Cylinder around which wire will be wrapped. The outer diameter of this cylinder will be the inner diameter of the loop antenna. I used a cylinder designed and 3D-printed by Tania. The cylinder's diameter is the inner diameter of the nest tunnel entrance, and it has a lip to stop the wire from slipping off ([3D Designs - Print Ready](https://github.com/lastralab/ParentalCareTracking/wiki/Hardware#3d-designs-print-ready))
+* Cylinder around which wire will be wrapped. The outer diameter of this cylinder will be the inner diameter of the loop antenna. I used a cylindrical bobbin designed and 3D-printed by Tania. The bobbin's diameter is the inner diameter of the nest tunnel entrance, and it has a lip on one end to stop the wire from slipping off ([3D Designs](https://github.com/lastralab/ParentalCareTracking/tree/staging/3D))
+
+* Strip of thin cardboard a little longer than the diameter of the bobbin, and about 3/8in wide. Tape the cardboard to the bobbin. This will make the antenna easier to slide off the bobbin and onto the RFID antenna cap that fits into the tunnel entrance 
+
+* 3D-printed RFID antenna cap and cover ([3D Designs](https://github.com/lastralab/ParentalCareTracking/tree/staging/3D))
 
 * Inductance meter. I used a Proster LCR Meter LCR Multimeter (for measuring inductance, capacitance, resistance, Amazon AIN 5060492194040)
 
-* Scotch tape
+* Hot glue gun
 
-* Electrical tape
+* Lighter
+
+* Heat gun (optional)
 
 * Wire cutters
 
-* Roller holder (toilet paper dispenser or roller holder on soldering station)
+* Roller holder. This may be included in some soldering stations, but you can also use a toilet paper dispenser
 
 * M4102 PIT tag (Eccel Technology bands with an inner diameter of 2.3mm for zebra finches, SKU 411)
 
-* Two 60 cm lengths of 24 AWG green/white stranded twisted pair hook-up wire (Jameco Electronics, SKU BX13-68251-GW)
+* One 60 cm length of 24 AWG green/white stranded twisted pair hook-up wire (Jameco Electronics, SKU BX13-68251-GW). This can be made longer or shorter depending on your setup
 
 * Two 24-26 AWG crimp tins (Digikey 0874210000) (pretty sure these are at the field center right now)
+
+* Heat-shrink plastic tubing
 
 * One 3 rectangular connector (1.50mm)(Digikey 0874390300)
 
@@ -225,6 +233,9 @@ The wire will need to be wrapped for at least 102 turns to make an antenna with 
 7. Lightly strip off or burn off insulation on the two ends of the magnet wire
 
 8. Solder the magnet wire to two strips of 24 gauge wires
+
+   * Each strand (1 green, 1 white) will be used to hold the 3-pin connector that will fit into the RFID reader. The magnetic wire used to make the antenna is too thin to fit into this connector directly
+
 
 9. Crimp leads into the 24–26-AWG terminals, then insert these terminals into the left and right slots of the 3-position 1.5mm connector (the middle slot will remain empty). This connector fits into the external antenna port on the RFID reader
 
