@@ -166,7 +166,7 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
 * M4102 PIT tags. I used Eccel Technology bands with an inner diameter of 2.3mm for zebra finches (SKU 411). If you're working with another avian species then be careful to choose an appropriate band size
 
-* Inductance meter. I used a Proster LCR Meter LCR Multimeter (for measuring inductance, capacitance, resistance, Amazon AIN 5060492194040)
+* Inductance meter. I used a Proster LCR Meter LCR Multimeter (for measuring inductance, capacitance, resistance, Amazon ASIN 5060492194040)
 
 * Hot glue gun
 
@@ -180,9 +180,9 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
 * Roller holder. This may be included in some soldering stations, but you can also use a toilet paper dispenser
 
-* Crimping tool that can handle 24 AWG crimp tins (company and part number TKTK)
+* Crimping tool that can handle 24 AWG crimp tins (IWISS SN-28B Dupont Crimping Tool AWG 18 to 28, Amazon ASIN: B00OMM4YUY)
 
-* Soldering iron or station and a spool of solder (I used the side-mounted solder roller holder on an X-Tronic soldering iron station. Make and part number TKTK)
+* Soldering iron or station and a spool of solder (I used the side-mounted solder roller holder on an X-Tronic soldering iron station. Amazon ASIN B079VVHPPS)
 
 ### Materials
 
@@ -194,7 +194,7 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
 * Two 24-26 AWG crimp tins (Digikey 0874210000)
 
-* Heat-shrink plastic tubing (size TKTK)
+* Heat-shrink plastic tubing
 
 * One 3-pin rectangular connector (1.50mm)(Digikey 0874390300)
 
@@ -212,7 +212,7 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
    * Wire gauge: 30
 
-The wire will need to be wrapped for at least 102 turns to make an antenna with the properties above. I recommend planning on 115 - 120 turns, which will allow for some extra length for tuning as needed
+   * The wire will need to be wrapped for at least 102 turns to make an antenna with the properties above. I recommend planning on 115 - 120 turns, which will allow for some extra length for tuning as needed
 
 3. Secure the free end of the magnet wire to the innermost edge of the RFID cap with a dab of hot glue. Leave a ~6in long end free to connect to a lead wire
 
