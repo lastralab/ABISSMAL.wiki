@@ -174,21 +174,23 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
 * Heat gun (optional)
 
+* Wire strippers that can strip 24 AWG wires
+
 * Wire cutters
 
 * Roller holder. This may be included in some soldering stations, but you can also use a toilet paper dispenser
 
 * Crimping tool that can handle 24 AWG crimp tins (company and part number TKTK)
 
-* Soldering iron or station and a spool of solder 
+* Soldering iron or station and a spool of solder (I used the side-mounted solder roller holder on an X-Tronic soldering iron station. Make and part number TKTK)
 
 ### Materials
 
 * Spool of 30 AWG enameled magnet wire. I used 8oz / 1606ft spools from Remington Industries (SKU 30SNSP.25)
 
-* Strip of thin cardboard a little longer than the diameter of the bobbin and no wider than 3/8in. Tape the cardboard around the bobbin. This will make the antenna easier to slide off the bobbin and onto the RFID antenna cap that fits into the tunnel entrance 
+* Strip of thin cardboard a little longer than the diameter of the bobbin and no wider than 3/8in
 
-* One length of 24 AWG green/white stranded twisted pair hook-up wire (Jameco Electronics, SKU BX13-68251-GW). The length of this wire will depend on your setup (e.g. how far the RFID reader will be from the entrance of the tunnel entrance).
+* One length of 24 AWG green/white stranded twisted pair hook-up wire (Jameco Electronics, SKU BX13-68251-GW). The length of this wire will depend on your setup (e.g. how far the RFID reader will be from the entrance of the tunnel entrance)
 
 * Two 24-26 AWG crimp tins (Digikey 0874210000)
 
@@ -198,7 +200,9 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
 ### Methods
 
-1. Use the [circuits.dk calculator](http://www.circuits.dk/calculator_multi_layer_aircore.htm) to calculate how the number of turns will be needed to make the antenna
+1. Tape the strip of cardboard around the bobbin. This will make the antenna easier to slide off the bobbin and onto the RFID antenna cap that fits into the tunnel entrance 
+
+2. Use the [circuits.dk calculator](http://www.circuits.dk/calculator_multi_layer_aircore.htm) to calculate how the number of turns will be needed to make the antenna
 
    * Inductance: 770 uH
 
@@ -208,40 +212,53 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
    * Wire gauge: 30
 
-The wire will need to be wrapped for at least 102 turns to make an antenna with the properties above. Update this number as needed after checking inductance with an inductance meter.
+The wire will need to be wrapped for at least 102 turns to make an antenna with the properties above. I recommend planning on 115 - 120 turns, which will allow for some extra length for tuning as needed
 
-2. Use the Scotch tape to secure the free end of the wire to the cylinder, hot glue is better. Leave a ~6in long end
+3. Secure the free end of the magnet wire to the innermost edge of the RFID cap with a dab of hot glue. Leave a ~6in long end free to connect to a lead wire
 
-3. Place the spool of wire on the roller dispenser. Wind the free end of the wire around the cylinder 102 times. I used the side-mounted solder roller holder on an X-Tronic soldering iron station. Upon reaching the total number of turns, unwind an extra length of wire from the spool that is long enough to add 5 - 10 more turns, and cut the wire with wire cutters
+4. Place the spool of magnet wire on the roller dispenser. Wind the free end of the wire around the cylindrical bobbin about 115 - 120 times, and make sure to keep each turn on top of the cardboard strip. The loop antenna needs to be narrow enough so that the 3D-printed cover can fit over it
 
    * I used a counter on my phone to keep track of the number of turns
 
-4. Check the inductance of the antenna by measuring inductance with the inductance meter. Set the Proster LCR inductance to 2mH, connect the positive and negative leads to the ends of the antennna, and check the reading in mH. Don't take the antenna off the pipe yet. Add or remove turns as needed so that the inductance consistently falls within 770 ± 50 uH
+   * Upon reaching the total number of turns, unwind an extra length of wire from the spool that is ~6in long, and cut the wire with wire cutters
 
-   * I made one antenna with about 102 tight turns and got inductance readings of 720 - 727 uH, the minimum end of the range. Later I did 120 looser turns around the inner cylinder of the cap that Tania printed, and got inductance of 782 uH. This antenna was wider than my previous tries, but I didn't have to slide it from the bobbin to this cap
+5. Check the inductance of the antenna with the inductance meter. Set the Proster LCR inductance to 2mH, connect the positive and negative leads to the ends of the antenna, and check the reading in mH. You can remove turns as needed 
+
+   * The inductance should fall within 770 ± 50 uH, but I found that an antenna with 115 - 120 turns and inductance of up to 890 uH detected PIT tags reliably at a distance of ~5 - 10mm. A previous antenna I made with 102 tight turns (no cardboard on the bobbin) yielded inductance readings of 720 - 727 uH and also detected tags well (but was very difficult to slip off the bobbin)
    
-   * If the wire comes loose from the cylinder or the antenna needs to be wrapped again, the wire can be wrapped around another cylindrical object (like a pencil) before rewrapping the antenna. Careful with tangles and knots in the wire, keep it as smooth as possible while rewrapping
+   * If the wire comes loose from the cylinder or the antenna needs to be wrapped again, the wire can be wrapped around another cylindrical object (like a pencil) and held in place with tape before rewrapping the antenna. Careful with tangles and knots in the wire, keep it as smooth as possible while rewrapping
 
-   * Used hot glue to secure the end of the antenna, leaving a ~6 in end 
+6. Slide the antenna off the bobbin and onto the inner cylinder of the 3D-printed RFID cap without letting it uncoil. Pull out the cardboard (it's ok if this tears), then secure the outer end of the antenna to the RFID cap with a dab of hot glue. Make sure to leave a ~6 in end for attaching a lead wire 
 
-
-
-5. When finished with tuning, slide the antenna off the pipe without letting it uncoil
-
-6. Secure the coils with two strips of electrical tape
-
-7. Lightly strip off or burn off insulation on the two ends of the magnet wire
+7. Burn about 1/4in or 1/2in of each loose end of the antenna with the lighter
 
 8. Solder the magnet wire to two strips of 24 gauge wires
 
-   * Each strand (1 green, 1 white) will be used to hold the 3-pin connector that will fit into the RFID reader. The magnetic wire used to make the antenna is too thin to fit into this connector directly
+   * Each insulated strand (1 green, 1 white) will be used to hold the 3-pin connector that will fit into the RFID reader. The magnet wire used to make the antenna is too thin to fit into this connector directly
 
+   * Use the wire strippers to strip off about 1/4in or 1/2in of insulation from each insulated strand of the 24 gauge wires
 
-9. Crimp leads into the 24–26-AWG terminals, then insert these terminals into the left and right slots of the 3-position 1.5mm connector (the middle slot will remain empty). This connector fits into the external antenna port on the RFID reader
+   * Wind each burned end of the magnet wire around one of the stripped 24 gauge wires before soldering
 
-10. Decide how to protect antenna. PlastiDip like Mason recommended? Or 3D-printed housing that slides into the tunnel entrance? Also decide how to protect the soldered connections between the antenna and lead wires. Electrical tape? Heat-shrink tubing?
+9. Use the crimping tool to crimp leads into the 24–26-AWG terminals or crimp tins, then insert these terminals into the left and right slots of the 3-position 1.5mm connector (the middle slot will remain empty). This connector fits into the external antenna port on the RFID reader
 
-11. Test the antenna by plugging the connector into the external antenna on the Raspberry Pi. Start the automated tracking software and pass a PIT tag over the antenna to see if the ID is printed to the log file or .csv. Also, the red light on the reader should turn to green when a tag is detected
+   * Use the wire strippers to strip a few millimeters of insulation of the loose ends of the 24 AWG leads
+
+   * Hold each crimp tin in a crimping cavity of the right size, then insert the stripped end of the wire and crimp the terminal without cutting through the wire
+
+   * The crimped terminals have a bump on one end. When inserting the terminals into the connector, hold these terminals upside down so that bump touches the bottom of the connector slot
+
+10. Protect the weaker and/or exposed joints of this setup (soldered joints, also the terminal ends of the lead wires) with heat shrink tubing. Select 3 lengths of heat shrink tubing. These can be cut down the middle and wrapped around the 2 soldered joints between the magnet and lead wires, and secured by applying heat with the heat gun or lighter. The same can be done for the ends of the lead wire that are inserted into the connector, as long as the heat shrink tubing catches the lip of the connector (to provide more stability).
+
+11. Test the antenna by plugging the connector into the external antenna port on the RFID reader. Make sure the Raspberry Pi is off when connecting or disconnecting antennas
+
+   * Turn the Pi back on. The LED onboard the RFID reader should be red if it detects the connected antenna. If not, this LED will blink
+
+   * Start the automated tracking software in a terminal window
+
+   * Open another terminal window and run `tail -f /home/pi/log/nameoflogfile` to track activity
+
+   * Pass a PIT tag over the antenna to see if the ID is printed to the log file. Keep an eye on the LED onboard the RFID reader. This should turn from red to green when a tag is detected
 
 ## 3D designs (Print-ready)
 [Nest entrance inverted model - Antenna](https://github.com/lastralab/ParentalCareTracking/blob/staging/3D/nest_entrance_inverted.stl): This is a cylinder used for wrapping wire to create loop antennas of the same diameter as the inner diameter of the nest tunnel entrance (approximately 40.31mm).
