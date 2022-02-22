@@ -154,15 +154,17 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
 * [MakeTronica video tutorial](https://www.youtube.com/watch?v=MrDXfCmt4-U)
 
-### Materials
+### Tools and equipment
 
-* Spool of 30 AWG enameled magnet wire. I used 8oz / 1606ft spools from Remington Industries (SKU 30SNSP.25)
+* 125kHz CognIoT RFID reader with 36 pins (can be purchased on [Tindie](https://www.tindie.com/products/CognIoT/125khz-rfid-reader-for-raspberry-pi/) or directly from the [CognIoT online store](https://cogniot.eu/wp/shop/)). You can contact CognIoT directly to order readers in bulk. Future versions of this RFID reader may be updated to fit on all 40 Rapsberry Pi 4 pins
 
-* Cylinder around which wire will be wrapped. The outer diameter of this cylinder will be the inner diameter of the loop antenna. I used a cylindrical bobbin designed and 3D-printed by Tania. The bobbin's diameter is the inner diameter of the nest tunnel entrance, and it has a lip on one end to stop the wire from slipping off ([3D Designs](https://github.com/lastralab/ParentalCareTracking/tree/staging/3D))
+* Raspberry Pi 4 Model B (any size RAM will do). The CognIoT RFID reader should also be compatible with other Raspberry Pi models, including the Zero (see Youngblood 2019 above)
 
-* Strip of thin cardboard a little longer than the diameter of the bobbin, and about 3/8in wide. Tape the cardboard to the bobbin. This will make the antenna easier to slide off the bobbin and onto the RFID antenna cap that fits into the tunnel entrance 
+* 3D-printed bobbin around which the magnetic wire will be wrapped to make the antenna. The outer diameter of this cylinder will be the inner diameter of the loop antenna. I used a cylindrical bobbin designed and 3D-printed by @lastralab. The bobbin's diameter is the inner diameter of the nest tunnel entrance, and it has a lip on one end to stop the wire from slipping off ([3D Designs](https://github.com/lastralab/ParentalCareTracking/tree/staging/3D))
 
 * 3D-printed RFID antenna cap and cover ([3D Designs](https://github.com/lastralab/ParentalCareTracking/tree/staging/3D))
+
+* M4102 PIT tags. I used Eccel Technology bands with an inner diameter of 2.3mm for zebra finches (SKU 411). If you're working with another avian species then be careful to choose an appropriate band size
 
 * Inductance meter. I used a Proster LCR Meter LCR Multimeter (for measuring inductance, capacitance, resistance, Amazon AIN 5060492194040)
 
@@ -176,25 +178,23 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
 * Roller holder. This may be included in some soldering stations, but you can also use a toilet paper dispenser
 
-* M4102 PIT tag (Eccel Technology bands with an inner diameter of 2.3mm for zebra finches, SKU 411)
+* Crimping tool that can handle 24 AWG crimp tins (company and part number TKTK)
 
-* One 60 cm length of 24 AWG green/white stranded twisted pair hook-up wire (Jameco Electronics, SKU BX13-68251-GW). This can be made longer or shorter depending on your setup
+* Soldering iron or station and a spool of solder 
 
-* Two 24-26 AWG crimp tins (Digikey 0874210000) (pretty sure these are at the field center right now)
+### Materials
 
-* Heat-shrink plastic tubing
+* Spool of 30 AWG enameled magnet wire. I used 8oz / 1606ft spools from Remington Industries (SKU 30SNSP.25)
 
-* One 3 rectangular connector (1.50mm)(Digikey 0874390300)
+* Strip of thin cardboard a little longer than the diameter of the bobbin and no wider than 3/8in. Tape the cardboard around the bobbin. This will make the antenna easier to slide off the bobbin and onto the RFID antenna cap that fits into the tunnel entrance 
 
-* Soldering iron or station and a spool of solder
+* One length of 24 AWG green/white stranded twisted pair hook-up wire (Jameco Electronics, SKU BX13-68251-GW). The length of this wire will depend on your setup (e.g. how far the RFID reader will be from the entrance of the tunnel entrance).
 
-* 125kHz CognIoT RFID reader with 36 pins (can be purchased on [Tindie](https://www.tindie.com/products/CognIoT/125khz-rfid-reader-for-raspberry-pi/) or directly from the [CognIoT online store](https://cogniot.eu/wp/shop/)). You can contact CognIoT directly to order readers in bulk. Future versions of this RFID reader may be updated to fit on all 40 Rapsberry Pi 4 pins
+* Two 24-26 AWG crimp tins (Digikey 0874210000)
 
-* Raspberry Pi 4  
+* Heat-shrink plastic tubing (size TKTK)
 
-
-TKTK - add info any materials used to cover RFID antenna. Plastidip? Or 3D-printed housing??
-
+* One 3-pin rectangular connector (1.50mm)(Digikey 0874390300)
 
 ### Methods
 
