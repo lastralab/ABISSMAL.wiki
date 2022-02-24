@@ -121,3 +121,6 @@ Remote Access Setup - SSH
 * Run `$ grep -nir "ERROR" /home/pi/log/` to find errors
 * Use specific strings to search in "" (examples: "Video recording", "Temperature", etc) 
 <img width="689" alt="grep" src="https://user-images.githubusercontent.com/22894897/154987819-703610fe-1a7d-4407-a85c-dc9c7d6a0e96.png">
+* Use tail to see logs in real time `tail -f /home/pi/log/pct_Box_01.log`
+* Use specific strings to tail `tail -f /home/pi/log/pct_Box_01.log |grep "Videos recorded"`
+<img width="333" alt="tail string" src="https://user-images.githubusercontent.com/22894897/155577863-3889c349-5b2f-4091-aaf6-8afb96942358.png">
