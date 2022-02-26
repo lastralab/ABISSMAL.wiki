@@ -9,7 +9,7 @@
 <h2>Project Milestones</h2>
 <br>
 <a href="https://github.com/lastralab/ParentalCareTracking/milestones">
-<img width="1189" alt="milestones" src="https://user-images.githubusercontent.com/22894897/154558994-b1874e4e-aca1-46f2-9654-045c993c1b75.png">
+<img width="985" alt="milestones" src="https://user-images.githubusercontent.com/22894897/155851724-b3b627a6-0096-4b52-b62d-d6e707c05f20.png">
 </a>
 <h2>Project Board</h2>
 <a href="https://github.com/lastralab/ParentalCareTracking/projects/1?fullscreen=true">
