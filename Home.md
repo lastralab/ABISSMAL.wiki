@@ -13,7 +13,6 @@
 </a>
 <h2>Project Board</h2>
 <a href="https://github.com/lastralab/ParentalCareTracking/projects/1?fullscreen=true">
-<img width="1185" alt="board" src="https://user-images.githubusercontent.com/22894897/154560098-4cdd3102-a6bd-43cf-b287-33ffed8654b8.png">
-</a>
+<img width="1219" alt="board" src="https://user-images.githubusercontent.com/22894897/155851763-01e10c27-4437-4c0a-9226-38236cefcc67.png"></a>
 <br>
 
