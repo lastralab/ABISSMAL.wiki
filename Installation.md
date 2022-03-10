@@ -125,3 +125,7 @@ Remote Access Setup - SSH
 <img width="549" alt="tail log" src="https://user-images.githubusercontent.com/22894897/155578541-698f634b-d603-499c-9d6e-5c86c8a87d0a.png"><br>
 * Use specific strings to tail `tail -f /home/pi/log/pct_Box_01.log |grep "Videos recorded"`<br>
 <img width="333" alt="tail string" src="https://user-images.githubusercontent.com/22894897/155577863-3889c349-5b2f-4091-aaf6-8afb96942358.png">
+
+### Cron Configuration
+* To verify Cron was configured correctly after running Main.sh, run `crontab -l` and the output should be something like: <br>
+`0 0 * * * bash /home/pi/Desktop/ParentalCareTracking/cron.sh`
