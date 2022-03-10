@@ -109,7 +109,7 @@ Remote Access Setup - SSH
 <h2>Cron Configuration</h2>
 * As far as the logging functionality goes, for now it's necessary to restart the screens (except video) every day, in order for them to start logging in a file for each day's date. Cron solves this problem by restarting them chronologically at midnight.<br>
 * To verify Cron was configured correctly after running Main.sh, run `crontab -l` and the output should be something like: <br>
- `0 0 * * * bash /home/pi/Desktop/ParentalCareTracking/cron.sh`   
+`0 0 * * * bash /home/pi/Desktop/ParentalCareTracking/cron.sh`   
 
 <h2>Troubleshooting</h2>
 
