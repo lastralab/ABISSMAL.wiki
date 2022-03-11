@@ -110,7 +110,8 @@ Remote Access Setup - SSH
 
 * As far as the logging functionality goes, for now it's necessary to restart the screens (except video) every day, in order for them to start logging in a file for each day's date. Cron solves this problem by restarting them chronologically at midnight.<br>
 * To verify Cron was configured correctly after running run_install.sh, run `cat /etc/crontab` and the last line should look something like: <br>
-`0 0     * * *   root /usr/bin/bash /path/to/ParentalCareTracking/cron.sh`   
+`0 0     * * *   root /usr/bin/bash /path/to/ParentalCareTracking/cron.sh`   <br>
+* To see cron logs use `tail -f /var/log/syslog | grep "cron"`
 
 <h2>Troubleshooting</h2>
 
