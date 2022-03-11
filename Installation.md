@@ -11,6 +11,7 @@ Raspberry Pi OS has the SSH server disabled by default. It can be enabled manual
 2. Navigate to the `Interfaces` tab
 3. Select `Enabled` next to `SSH`
 4. Click `OK`
+5. Follow instructions from https://www.raspberrypi.com/documentation/computers/remote-access.html to find the IP address.
 
 ### SSMTP configuration
 
