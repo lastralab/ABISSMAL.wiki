@@ -1,4 +1,4 @@
-![TM3_DataFlow_Diagram](https://user-images.githubusercontent.com/22894897/154729027-37bd6c01-7db3-4528-8d03-09023e38c728.png)
+![PCT_wiring_diagram](https://user-images.githubusercontent.com/22894897/158252273-c0f29409-758e-42ab-a7f9-9ffec5db2a84.png)
 
 # 1. Set up Raspberry Pi
 
