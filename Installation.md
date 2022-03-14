@@ -109,10 +109,11 @@ Remote Access Setup - SSH
 
 <h2>Cron Configuration</h2>
 
-* As far as the logging functionality goes, for now it's necessary to restart the screens (except video) every day, in order for them to start logging in a file for each day's date. Cron solves this problem by restarting them chronologically at midnight.<br>
+* As far as the logging functionality goes, for now it's necessary to restart the screens (except video) every day, in order for them to start logging in a file for each day's date. Cron solves this problem by restarting them chronologically at 00:15.<br>
 * To verify Cron was configured correctly after running run_install.sh, run `cat /etc/crontab` and the last line should look something like: <br>
-`0 0     * * *   pi /usr/bin/bash /path/to/ParentalCareTracking/cron.sh >> /home/pi/log/pct_cron.log` <br>
+`15 0     * * *   pi /usr/bin/bash /path/to/ParentalCareTracking/cron.sh >> /home/pi/log/pct_cron.log` <br>
 * To see PCT cron logging use `tail -f /home/pi/log/pct_cron.log`
+* If you run run_install.sh more than once, make sure there's only one line in /etc/crontab that specifies the PCT cron job, other wise remove the duplicated lines with vim/nano editor as sudo.
 
 <h2>Troubleshooting</h2>
 
