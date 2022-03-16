@@ -103,9 +103,12 @@ Remote Access Setup - SSH
     >
 - > ping {machine}
   >
-- From remote computer
+- Connection from computer using the same network
 
   - > ssh pi@{hostname}
+- Download files using scp
+  - > scp pi@{hostname}:a_file /any/local/dir
+
 
 <h2>Cron Configuration</h2>
 
