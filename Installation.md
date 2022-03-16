@@ -34,7 +34,8 @@ Remote Access Setup - SSH
 
   - > ssh pi@{hostname}
 - Download files using scp
-  - > scp pi@{hostname}:a_file /any/local/dir
+  - > scp pi@{hostname}:/pi/path/to/files/single_file.csv /any/local/dir
+  - > scp -r pi@{hostname}:/pi/path/to/folder /any/local/dir
 
 
 ### SSMTP configuration
