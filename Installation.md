@@ -13,6 +13,30 @@ Raspberry Pi OS has the SSH server disabled by default. It can be enabled manual
 4. Click `OK`
 5. Follow instructions from https://www.raspberrypi.com/documentation/computers/remote-access.html to find the IP address.
 
+Remote Access Setup - SSH
+
+- Change Raspberry Pi default password to avoid unwanted users
+- Write all passwords in a safe place
+- Follow steps from <a href="https://www.raspberrypi.com/documentation/computers/remote-access.html">Raspberry Pi Documentation - Remote Access</a>:
+
+  - Find IP address
+  - Enable SSH
+- > hostname -I
+  >
+- > nmap -sn {hostname}/24
+  >
+
+  - > Nmap scan report for {machine} (hostname)
+    >
+- > ping {machine}
+  >
+- Connection from computer using the same network
+
+  - > ssh pi@{hostname}
+- Download files using scp
+  - > scp pi@{hostname}:a_file /any/local/dir
+
+
 ### SSMTP configuration
 
 Authorize access to your Google account
@@ -85,30 +109,6 @@ SSMTP Configuration
 After entering these items, the RaspberryPi will auto-restart in 5 seconds.
 
 ---
-
-Remote Access Setup - SSH
-
-- Change Raspberry Pi default password to avoid unwanted users
-- Write all passwords in a safe place
-- Follow steps from <a href="https://www.raspberrypi.com/documentation/computers/remote-access.html">Raspberry Pi Documentation - Remote Access</a>:
-
-  - Find IP address
-  - Enable SSH
-- > hostname -I
-  >
-- > nmap -sn {hostname}/24
-  >
-
-  - > Nmap scan report for {machine} (hostname)
-    >
-- > ping {machine}
-  >
-- Connection from computer using the same network
-
-  - > ssh pi@{hostname}
-- Download files using scp
-  - > scp pi@{hostname}:a_file /any/local/dir
-
 
 <h2>Cron Configuration</h2>
 
