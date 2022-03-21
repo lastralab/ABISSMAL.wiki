@@ -28,7 +28,7 @@
 
 
 
-TKTK Need to include software setup, changes necessary to run RFID reader, cloning local version of this repo, updating arguments in specific files (time to pause camera or do backups, box ids, email?? etc), WiFi connection, ssh connection
+TKTK Need to include software setup, changes necessary to run RFID reader, cloning local version of this repo, updating arguments in specific files (time to pause camera or do backups, box ids, email?? etc), WiFi connection, ssh connection. See Evernote for RFID reader set up, including downloading original RFID reader code and changing the Python version
 
 
 # 2. Prepare external hard drives
