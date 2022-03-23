@@ -143,5 +143,10 @@ After entering these items, the RaspberryPi will auto-restart in 5 seconds.
 * `du --summarize --human-readable /media/pi/<YourDriveName>/<DataPath>/*`
 <br><br>
 ![image](https://user-images.githubusercontent.com/22894897/159739197-cac56ccb-9b61-41dd-ae29-7ae40c6d76a7.png)
+* `df --human-readable /media/pi/Box_00/` <br>
+```bash
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       932G   35G  897G   4% /media/pi/Box_00
+```
 
 
