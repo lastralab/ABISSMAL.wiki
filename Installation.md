@@ -141,4 +141,7 @@ After entering these items, the RaspberryPi will auto-restart in 5 seconds.
 ### Monitoring external drive space
 
 * `du --summarize --human-readable /media/pi/<YourDriveName>/<DataPath>/*`
+<br><br>
+![image](https://user-images.githubusercontent.com/22894897/159739197-cac56ccb-9b61-41dd-ae29-7ae40c6d76a7.png)
+
 
