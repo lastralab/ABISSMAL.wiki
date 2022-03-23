@@ -149,6 +149,14 @@ After entering these items, the RaspberryPi will auto-restart in 5 seconds.
 35G     /media/pi/Box_00/Data/Video
 ```
 <br>
+* `df --human-readable /media/pi/Box_00/`<br>
+```bash
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       932G   35G  897G   4% /media/pi/Box_00
+```
+
+
+***
 
 
 
