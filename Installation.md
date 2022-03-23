@@ -128,19 +128,19 @@ After entering these items, the RaspberryPi will auto-restart in 5 seconds.
     >
   - Ctrl + C
 
-### Searching logs
+<h2>Searching logs</h2>
 
 * Run `$ grep -nir "ERROR" /home/pi/log/` to find errors
-* Use specific strings to search in "" (examples: "Video recording", "Temperature", etc) 
+* Use specific strings to search in "" (examples: "Video recording", "Temperature", etc) <br>
 <img width="500" alt="grep" src="https://user-images.githubusercontent.com/22894897/154987819-703610fe-1a7d-4407-a85c-dc9c7d6a0e96.png"><br>
 * Use tail to see logs in real time `tail -f /home/pi/log/pct_Box_01.log`<br>
 <img width="333" alt="tail log" src="https://user-images.githubusercontent.com/22894897/155578541-698f634b-d603-499c-9d6e-5c86c8a87d0a.png"><br>
 * Use specific strings to tail `tail -f /home/pi/log/pct_Box_01.log |grep "Videos recorded"`<br>
 <img width="500" alt="tail string" src="https://user-images.githubusercontent.com/22894897/155577863-3889c349-5b2f-4091-aaf6-8afb96942358.png">
 
-### Monitoring external drive space
+<h2>Monitoring external drive space</h2>
 
-* `du --summarize --human-readable /media/pi/<YourDriveName>/<DataPath>/*`<br>
+* `du --summarize --human-readable /media/pi/<YourDriveName>/<DataPath>/*` <br>
 ```bash
 950K    /media/pi/Box_00/Data/IRBB
 4.4M    /media/pi/Box_00/Data/Logs
@@ -148,13 +148,12 @@ After entering these items, the RaspberryPi will auto-restart in 5 seconds.
 996K    /media/pi/Box_00/Data/Temp
 35G     /media/pi/Box_00/Data/Video
 ```
-<br>
-* `df --human-readable /media/pi/Box_00/`<br>
+* `df --human-readable /media/pi/Box_00/` <br>
 ```bash
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1       932G   35G  897G   4% /media/pi/Box_00
 ```
-
+<br>
 
 ***
 
