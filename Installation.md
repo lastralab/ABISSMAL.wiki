@@ -138,3 +138,7 @@ After entering these items, the RaspberryPi will auto-restart in 5 seconds.
 * Use specific strings to tail `tail -f /home/pi/log/pct_Box_01.log |grep "Videos recorded"`<br>
 <img width="500" alt="tail string" src="https://user-images.githubusercontent.com/22894897/155577863-3889c349-5b2f-4091-aaf6-8afb96942358.png">
 
+### Monitoring external drive space
+
+* `du --summarize --human-readable /media/pi/<YourDriveName>/<DataPath>/*`
+
