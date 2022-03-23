@@ -140,7 +140,7 @@ After entering these items, the RaspberryPi will auto-restart in 5 seconds.
 
 <h2>Monitoring external drive space</h2>
 
-* `du --summarize --human-readable /media/pi/<YourDriveName>/<DataPath>/*` <br>
+* `du -s -h /media/pi/<YourDriveName>/<DataPath>/*` <br>
 ```bash
 950K    /media/pi/Box_00/Data/IRBB
 4.4M    /media/pi/Box_00/Data/Logs
@@ -148,7 +148,7 @@ After entering these items, the RaspberryPi will auto-restart in 5 seconds.
 996K    /media/pi/Box_00/Data/Temp
 35G     /media/pi/Box_00/Data/Video
 ```
-* `df --human-readable /media/pi/Box_00/` <br>
+* `df -h /media/pi/Box_00/` <br>
 ```bash
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1       932G   35G  897G   4% /media/pi/Box_00
