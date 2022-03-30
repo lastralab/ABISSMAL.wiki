@@ -121,6 +121,15 @@ After entering these items, the RaspberryPi will auto-restart in 5 seconds.
 
 <h2>Troubleshooting</h2>
 
+### External Drive not found
+When using ssh connection to the raspberry pi, the external drive might not be found in /media/pi/. A few extra steps are required in order for it to be used by the Backups.py script. <br />
+1. Mount the external drive (ED) using sudo ```sudo mount /dev/sda1 /media/pi/YourEDName``` <br />
+2. Give it permissions so that username 'pi' can write in it: <br />
+```$ sudo -s``` <br />
+```# chmod -R 777 /media/pi/YourEDName/Data``` <br />
+```# exit``` <br />
+Note: Exit root mode so you won't run anything else under the root user
+<br />
 <h3>LED still ON after detaching all screens</h3>
 
 - Open terminal in root folder, run:
