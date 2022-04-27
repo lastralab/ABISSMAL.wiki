@@ -8,7 +8,7 @@
 
 * Power supply
 
-* Raspberry Pi SD card (we used TKTK)
+* Raspberry Pi SD card (we used 32Gb or 64 Gb with rasbian pre-installed)
 
 * SD card adapter (unless you have a laptop with a built-in port)
 
@@ -22,13 +22,24 @@
 
 ## Methods
 
-1. Format the SD card on another computer??
+1. Insert the SD card with Rasbian pre-installed, and connect a USB keyboard, USB mouse, mini-HDMI to HDMI cable connected to a display, and power cord
 
-2. Connect the USB mouse and keyboard as well as the display (via the HDMI to mini HDMI cable). Connect the power supply to turn on the Pi
+2. Turn the power supply on
 
+3. Follow the automated prompts to set up the language, keyboard, Pi password, WiFi connection, and default package installations
 
+4. Enable the camera by selecting the Raspberry Pi Configuration from the Preferences menu, then navigate to the Interfaces tab and selected "Enabled" next to Camera, click OK
 
-TKTK Need to include software setup, changes necessary to run RFID reader, cloning local version of this repo, updating arguments in specific files (time to pause camera or do backups, box ids, email?? etc), WiFi connection, ssh connection. See Evernote for RFID reader set up, including downloading original RFID reader code and changing the Python version
+5. While in the Raspberry Pi Configuration window, make sure the Pi is set up for interfacing with the RFID reader by checking out Interface options, then P6 Serial , and select the options to disable the login shell over serial, and enable serial hardware. Changes to the Pi configuration can also be done by accessing the configuration setup from a Terminal window (`sudo raspi-config`)
+
+6. Save these changes and reboot the Pi
+
+7. To finish setting up the Pi for the RFID reader, open the file /boot/config.txt and make the following changes:
+
+    * Add `enable_uart=1` to the bottom of the file (section `[all]`), unless it's already there
+    * Add `dtoverlay=disable-bt` to the bottom of the file (section `[all]`)
+    * Uncomment or add the line `dtparam=i2c_arm=off` under `Uncomment some or all of these to enable the optional hardware interfaces`
+    * Uncomment the line `dtparam=spi=on` in the same section as immediately above
 
 
 # 2. Prepare external hard drives
@@ -76,7 +87,15 @@ Reboot the Pi.
    * Click the green check that pops up to apply all operations
    * Reboot the Pi
 
-9. Test the hard drive ownership and permissions by creating a test folder and copying a file into it. If you get error messages then check out Linux forums for how to reset hard drive permissions and ownership
+9. To ensure that the external hard drive will be accessible throughout a headless (ssh) connection to the Pi, do the following:
+
+    * Unmount the hard drive: `umount /media/pi/Box_01`
+    * Create a mount folder with the name of the external hard drive: `sudo mkdir /media/pi/Box_01`
+    * Mount the external drive to the mount folder: `sudo mount /dev/sda1 /media/pi/Box_01`, make sure to use the correct volume label and drive name
+    * Make the 'Data' folder inside the drive where data from the behavioral tracking system will be saved: `sudo mkdir /media/pi/Box_01/Data`
+    * Change the drive permissions so that the 'pi' user can read/write to the drive: `sudo chmod -R 777 /media/pi/Box_01/Data`
+
+10. Test the hard drive ownership and permissions by creating a test folder and copying a file into it. If you get error messages then check out Linux forums for how to reset hard drive permissions and ownership
 
 
 # 3. Connect tracking devices to the Raspberry Pi
