@@ -30,13 +30,15 @@
 
 4. Install the parental care tracking system (see instructions in the main README of the repository)
 
-5. Enable the camera by selecting the Raspberry Pi Configuration from the Preferences menu, then navigate to the Interfaces tab and selected "Enabled" next to Camera, click OK
+5. Set up ssh on the Pi for remote connections (see Installation on Wiki)
 
-6. While in the Raspberry Pi Configuration window, make sure the Pi is set up for interfacing with the RFID reader by checking out Interface options, then P6 Serial , and select the options to disable the login shell over serial, and enable serial hardware. Changes to the Pi configuration can also be done by accessing the configuration setup from a Terminal window (`sudo raspi-config`)
+6. Enable the camera by selecting the Raspberry Pi Configuration from the Preferences menu, then navigate to the Interfaces tab and selected "Enabled" next to Camera, click OK
 
-7. Save these changes and reboot the Pi
+7. While in the Raspberry Pi Configuration window, make sure the Pi is set up for interfacing with the RFID reader by checking out Interface options, then P6 Serial , and select the options to disable the login shell over serial, and enable serial hardware. Changes to the Pi configuration can also be done by accessing the configuration setup from a Terminal window (`sudo raspi-config`)
 
-8. To finish setting up the Pi for the RFID reader, open the file /boot/config.txt and make the following changes:
+8. Save these changes and reboot the Pi
+
+9. To finish setting up the Pi for the RFID reader, open the file /boot/config.txt and make the following changes:
 
     * Add `enable_uart=1` to the bottom of the file (section `[all]`), unless it's already there
     * Add `dtoverlay=disable-bt` to the bottom of the file (section `[all]`)
