@@ -41,6 +41,7 @@
     * Uncomment or add the line `dtparam=i2c_arm=off` under `Uncomment some or all of these to enable the optional hardware interfaces`
     * Uncomment the line `dtparam=spi=on` in the same section as immediately above
 
+8. Install the parental care tracking system (see instructions in the main README of the repository)
 
 # 2. Prepare external hard drives
 
