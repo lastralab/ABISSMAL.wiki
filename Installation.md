@@ -121,6 +121,10 @@ After entering these items, the RaspberryPi will auto-restart in 5 seconds.
 
 <h2>Troubleshooting</h2>
 
+<h3>No sockets found after executing Main.sh</h3>
+
+This error usually indicates that one of the devices to the Pi wasn't set up correctly, which caused one or more screens to fail. Check that you set up all devices correctly. For instance, for the temperature sensor to work, it needs to be connected to 3.3V power and GPIO pin #4 for 1-wirre data transfer, and the Pi needs to be set up to communicate with this device before running Main.sh.
+
 ### External Drive not found
 When using ssh connection to the raspberry pi, the external drive might not be found in /media/pi/. A few extra steps are required in order for it to be used by the Backups.py script. <br />
 1. Mount the external drive (ED) using sudo ```sudo mount /dev/sda1 /media/pi/YourEDName``` <br />
