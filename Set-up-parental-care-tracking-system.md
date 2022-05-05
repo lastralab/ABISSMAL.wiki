@@ -48,10 +48,10 @@
 10. Also make sure the default Python version is set to Python 3 for compatibility with the RFID reader code:
 
     * Check which Python versions are on the Pi: `python --version` and ``python3 --version``
-    * Then list the available alternatives: `sudo update-alternatives --list python`
-    * Update the Python alternatives to list Python3 as the default (the last version specified take priority), using the output from the command above, for instance:
+    * Then list the available alternatives: `sudo update-alternatives --list python`. You'll probably get an error about an empty list
+    * Update the Python alternatives to list Python3 as the default (the last version specified take priority), using the output from the commands above with python 2 and 3 versions, for instance:
        * sudo update-alternatives --install /usr/bin/python python /usr/bin/python2.7 1
-       * sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.5 2
+       * sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.7 2
     * Check this update by typing `python --version``
 
 
