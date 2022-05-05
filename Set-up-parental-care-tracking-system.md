@@ -45,6 +45,22 @@
     * Uncomment or add the line `dtparam=i2c_arm=off` under `Uncomment some or all of these to enable the optional hardware interfaces`
     * Uncomment the line `dtparam=spi=on` in the same section as immediately above
 
+10. Set up the Pi to communicate with the temperature sensor:
+
+    * Open the config.txt file by running `sudo vim /boot/config.txt` or `sudo nano /boot/config.txt`
+    * Add the following text to the bottom of the file: `dtoverlay=w1-gpio`, then save and close the file
+    * Reboot the Pi with `sudo reboot`
+    * Once the Pi has rebooted, run `modprobe` to load the right modules for communication with the sensor:
+      `sudo modprobe w1-gpio`
+      `sudo modprobe w1-therm`
+    * Check the directory for this device to ensure setup was performed correctly. if so, the results of `ls` should include a subfolder that starts with "28", and the results of `ls 28-*` should include "w1_slave"
+      `cd /sys/bus/w1/devices`
+      `ls`
+      `ls 28-*"
+    * Check the contents of the "w1_slave file", this should contain a first line with YES or NO. If YES, then second line should have a temperature value, such as t=12000
+      `cd 28-*`
+      `cat w1_slave`
+
 
 # 2. Prepare external hard drives
 
