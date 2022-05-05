@@ -38,14 +38,24 @@
 
 8. Save these changes and reboot the Pi
 
-9. To finish setting up the Pi for the RFID reader, open the file /boot/config.txt and make the following changes:
+9. To continue setting up the Pi for the RFID reader, open the file /boot/config.txt and make the following changes:
 
     * Add `enable_uart=1` to the bottom of the file (section `[all]`), unless it's already there
     * Add `dtoverlay=disable-bt` to the bottom of the file (section `[all]`)
     * Uncomment or add the line `dtparam=i2c_arm=off` under `Uncomment some or all of these to enable the optional hardware interfaces`
     * Uncomment the line `dtparam=spi=on` in the same section as immediately above
 
-10. Set up the Pi to communicate with the temperature sensor:
+10. Also make sure the default Python version is set to Python 3 for compatibility with the RFID reader code:
+
+    * Check which Python versions are on the Pi: `python --version` and ``python3 --version``
+    * Then list the available alternatives: `sudo update-alternatives --list python`
+    * Update the Python alternatives to list Python3 as the default (the last version specified take priority), using the output from the command above, for instance:
+       * sudo update-alternatives --install /usr/bin/python python /usr/bin/python2.7 1
+       * sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.5 2
+    * Check this update by typing `python --version``
+
+
+11. Set up the Pi to communicate with the temperature sensor:
 
     * Open the config.txt file by running `sudo vim /boot/config.txt` or `sudo nano /boot/config.txt`
     * Add the following text to the bottom of the file: `dtoverlay=w1-gpio`, then save and close the file
