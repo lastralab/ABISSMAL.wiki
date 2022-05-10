@@ -128,7 +128,37 @@ Reboot the Pi.
 10. Test the hard drive ownership and permissions by creating a test folder and copying a file into it. If you get error messages then check out Linux forums for how to reset hard drive permissions and ownership
 
 
-# 3. Connect tracking devices to the Raspberry Pi
+# 5. Set up parental care tracking software on the Raspberry Pi
+
+## Materials
+
+## Methods
+
+1. Run sudo apt-get install git in your RaspberryPi.
+
+2. Go to desired directory to download this project, e.g. `cd ./Desktop/`
+
+3. Clone this repository `git clone https://github.com/lastralab/ParentalCareTracking.git`
+
+4. Ensure you're on the main branch `git checkout main`
+
+5. Run `git fetch` to get all remote changes
+
+6. Run `git pull origin main` to make all remote changes
+
+7. Check you're on the main branch with `git branch`, then create a local version of the main branch with `git checkout -b local-main`. This is to ensure that any pushes made to the remote repository don't accidentally overwrite the main branch
+
+8. From root directory /path/to/ParentalCareTracking/ run:
+    * sudo bash run_install.sh
+    * Enter your password (we recommend to set a password for your raspberry pi)
+    * Insert setup information accordingly
+    * Raspberry pi will be restarted automatically to apply changes
+    * If you are using ssh connection, you might need to mount the external drive
+    * Run bash Main.sh without sudo to start collecting data
+
+9. You will need to rerun the run_install script any time you pull changes from GitHub. If you execute run_install more than once on the same Pi, you'll also need to remove extra lines in the crontab file (see the Troubleshooting section in this Wiki)
+
+# 4. Connect tracking devices to the Raspberry Pi
 
 ## Materials
 
