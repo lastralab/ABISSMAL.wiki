@@ -17,3 +17,19 @@
       1. Less secure app access is not available for accounts with 2-step verification
          enabled. Such accounts need an application-specific password to grant
          access.
+
+
+
+1. Enter the email address to send emails from (gmail)
+
+   * The email you will use to send email alerts to the same and/or other email addresses.
+   * Example: miemail@gmail.com
+2. Enter the email password
+
+* It won't be shown in the screen, this will provide the RaspberryPi access to your email for the only purpose to use it to send email alerts.
+
+3. Enter email(s) to send error alerts.
+
+* You can add as many emails as you want, but they have to be sorrounded by single quotes and separated by a comma.
+* Example: 'email1@email.com', 'email2@email.com'
+* The provider doesn't matter, could be any valid email address.
