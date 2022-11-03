@@ -2,6 +2,10 @@
 <h2>Git Workflow</h2>
 <a href="https://github.com/lastralab/ParentalCareTracking/projects/1?fullscreen=true"><img width="763" alt="git flow" src="https://user-images.githubusercontent.com/22894897/150058257-d3c12516-95c2-45c8-b1d3-2591c44f5616.png"></a>
 <br>
+<h3>Collaboration Roles</h3>
+Project Manager.- Repository structure, moving/closing issues.
+Code owner.- Code reviewing, testing, merging pull requests.
+Collaborator.- Creating issues, pushing code, creating pull requests to staging.
 <h2>Project Milestones</h2>
 <br>
 <a href="https://github.com/lastralab/ParentalCareTracking/milestones?direction=asc&sort=due_date&state=open">
