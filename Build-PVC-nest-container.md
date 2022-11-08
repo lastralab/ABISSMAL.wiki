@@ -104,3 +104,87 @@ If a mount pops off of the container while drilling at this step, then rip off t
 
 3.11. Use the thin file to clean the edges of the mount holes and the new holes in the PVC. Remove burrs and threads of PVC, especially for the LED holes
 
+
+# Step 4. Make doors for nest containers
+
+## Materials
+
+* Full-face respirator, work gloves, ear muffs
+* Vice and workbench
+* ~14 cm lengths of 3in diameter PVC with circular entrance holes and beam breaker mounts
+* Multi-tool with semi-circular bit
+* Cordless drill
+* 5/64 in and 3/16 in drill bits
+* Small vice grips
+* Heavy duty wire cutters
+* 3/4 in hinges with 4 screw holes x 2
+* 2-28 x 3/8in long Phillips head screws x 8
+* M5 12mm long screws x 2 
+* Thin flexible wire (~ 2 - 4in long)
+* Dremel with a cylindrical bit for grinding/smoothing
+* Pencil
+* Flexible cloth measuring tape
+* Flexible metal measuring tape
+* Small and large Phillips head screwdrivers
+
+## Methods
+
+4.1. Protect yourself with the respirator, work gloves, and ear muffs
+
+4.2. Place the PVC in the vice with the entrance hole facing straight down
+
+4.3. Use the pencil and cloth measuring tape to mark a door on the opposite side of the entrance hole:
+
+   * 5cm from the bottom of the container
+   * A 10cm wide, 8cm tall door
+
+4.4. Use the metal measuring tape as a guide to extend these marked lines and outline the straight edges 
+
+4.5. Place each hinge about 1cm from the top and bottom of the marked door, while lining up the middle of the hinge with the line marking the left side of the door. Use the pencil to mark where the holes for each screw (4 per hinge, 8 total) should be drilled
+
+4.6. Drill these holes using the 5/6in bit
+
+4.7. Cut out the door along the marked lines with the multi-tool 
+
+4.8. Use the Dremel and smoothing bit to smooth all new edges around and on the door itself
+
+4.9. Cut the hinge screws so that they don’t poke into the inside of the nest container. Hold each screw about halfway down from the head with the vice grips and clip off the extra length with the wire cutters
+
+4.10. Use the small screwdriver to attach each hinge with the trimmed screws
+
+4.11. Drill 2 holes with the 3/16 in bit for the M5 screws. These screws will hold thin flexible wire to secure the door:
+
+   * Drill one hole on the top right of the door, 1 cm from the top and 1 cm in from the edge of the door
+   * Drill another hole in the main container in line with the edge of the door and 1cm to the right of the door
+
+4.12. Attach these screws with the large screwdriver, making sure the ends are flush with the inside of the container. Make a loop fastener by twisting the thin wire around these screws with the vice grip
+
+
+# Step 5. Finishing touches on the nest containers
+
+## Materials
+
+* Full-face respirator, work gloves, ear muffs
+* Vice and workbench
+* ~14 cm lengths of 3in diameter PVC with circular entrance holes and beam breaker mounts
+* Multi-tool with semi-circular bit
+* Cordless drill
+* 5/64 in and 3/16 in drill bits
+* Small vice grips
+* Heavy duty wire cutters
+* 3/4 in hinges with 4 screw holes x 2
+* 2-28 x 3/8in long Phillips head screws x 8
+* M5 12mm long screws x 2 
+* Thin flexible wire (~ 2 - 4in long)
+* Dremel with a cylindrical bit for grinding/smoothing
+* Pencil
+* Flexible cloth measuring tape
+* Flexible metal measuring tape
+* Small and large Phillips head screwdrivers
+
+## Methods
+
+5.1. Protect yourself with the respirator, work gloves, and ear muffs
+
+
+
