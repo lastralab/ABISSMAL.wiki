@@ -1,4 +1,108 @@
-![PCT_wiring_diagram](https://user-images.githubusercontent.com/22894897/158252273-c0f29409-758e-42ab-a7f9-9ffec5db2a84.png)
+# Step 1. Solder a customized printed circuit board (PCB)
+
+The customized PCB allows for connecting more sensors to the Raspberry Py by extending the general purpose input and output pins (GPIO).
+
+## Materials
+
+* Adafruit Perma Porto 1/2 sized breadboard and 40 pin Raspberry Pi GPIO kit with the ribbon cable (using the breadboard as the PCB)
+
+* Strips of pin headers compatible with soldering
+
+* 330 ohm resistor
+
+* Red LED
+
+* Solid core 22 AWG PVC coated wire in red and black
+
+* Soldering iron station. Digital irons provide better temperature control for safety
+
+* Helping hands and magnetic cones, or a tabletop vice
+
+* 1/2 sized breadboard (plastic)
+
+* Diagram of the PCB with the holes to be soldered filled in as a guide
+
+* Diagonal wire cutters
+
+* Wire strippers
+
+* Hot glue gun
+
+* Small vice grips or pliers
+
+* Desoldering tool or pump to clean up mistakes
+
+* A tabletop workspace protected with silicone or plastic mats
+
+## Methods
+
+1.1. Break apart the strips of pin headers by hand or with the wire cutters to the following sizes:
+
+   * 16-strip x 2 (for the RFID reader)
+
+   * 8-strip x 2 (for the positive and negative connections of other sensors)
+
+   * 2-strip x 1 (for the data connections of the beam breakers)
+
+   * 1-strip x 2 (for positive and 1-wire data connections of the temperature probe)
+
+1.2. Cut the red and black jumper cables to size:
+
+   * Cut one 6 cm length of the black wire, one 6 cm length of the red wire, and one 4 cm length of the black wire
+
+   * Strip about 1 cm of insulation off either end of each wire
+
+1.3. Prepare the resistor and LED for soldering:
+
+   * Bend the long (positive for Adafruit LEDs) leg so it looks like it’s taking a short step forward
+
+   * Bend both legs of the resistor downwards, right next to the body of the resistor
+
+1.4. Prep the 1/2-sized breadboard (plastic, not the PCB) by disconnecting the leftmost side. The middle and rightmost chunks should remain. This breadboard will be used to secure pin headers while soldering
+
+1.5. Turn the soldering iron on. If it’s digital, turn it up to at least 610 degrees F
+
+1.6. Push each of the 2 16-strip pin headers into row 1, columns d and g (respectively) of the breadboard, with the long pin side down. Then place the PCB on top of the pin headers, face down so the gold circles on the back are face up. The pin headers should sit immediately adjacent to either side of the GPIO adapter chunk outlined in the middle
+
+1.7. Check that the short sides of the pin headers stick out evenly above the back side of the PCB. If not, take off the PCB and either use a flat hard edge to push the pins down, or a small vice grips to pull them up if they’re too short. Then replace the PCB
+
+1.8. Solder all 32 pins. Let the solder dry briefly, then remove the PCB and pins from the breadboard
+
+1.9. Repeat steps 1.6 to 1.8 for the 8-step, 2-strip, and 1-strip pins (all together):
+
+   * Push one 8-strip into rows 6-13, column E
+   * Push the next 8-strip into rows 14-21, column D
+   * Push the 2-strip into rows 19-20, column B
+   * Push the 2 1-strips into rows 3 and 6, respectively, in column B
+
+Carefully place the PCB so that the single pin headers fall into the holes for the 3V power and the #4 1-wire data hole. All others should fall into place. Use the helping hands to evenly secure the PCB before soldering
+
+1.10. Place the 40 pin GPIO socket header in its location at the center of the PCB. Make sure to line up the groove of the header with the groove marked on the board. Flip the socket header and PCB upside down, then solder all 40 pins. Use the helping hands or magnetic cones to keep the PCB in place
+
+1.11. Place the 3 jumper cables, the resistor, and the LED on the PCB. As these are each placed, bend the ends that stick out behind the PCB to hold each piece in place:
+
+   * Place the 6 cm long red wire in the top 5v0 hole (column J) on the top right of the PCB, and the top hole of the positive strip marked on the left side of the PCB
+
+   * Place the 6 cm long black wire in the top GND hole (column J, 3rd hole from the top) on the top right of the PCB, and the top hole of the negative strip marked on the left side of the PCB
+
+   * Place the 4 cm long black wire in row 24, column F on the right side of the PCB, and the leftmost hole in the last GND row above
+
+   * Secure the resistor on row 24 as well, with the legs in columns G and I, respectively
+
+   * Put the negative (short and straight) leg of the LED in row 24, column J, and the positive (long, bent) leg in row #16 of the GPIO area and column J
+
+1.12. Solder each of these pieces after flipping the PCB to be upside down, and holding it in place with either helping hands, magnetic cones, or the vice
+
+1.13. Use the diagonal cutters to clip off the extra long ends of each piece on the back of the PCB
+
+1.14. Double-check the quality of the soldering:
+
+   * All soldered connections should look stable (see examples in video tutorials)
+
+   * There should not be solder connecting rows or columns that aren’t already meant to be connected
+
+1.15. If all soldered connections look good, then use a hot glue gun to dab hot glue over all the ends of the jumper cables, the entire resistor, and the legs of the LED. This is to cover up exposed metal that will be live connections once the Pi is turned on, which reduces the likelihood of short circuiting by accidentally touching a live connection
+
 
 
 # Step 2. Make a RFID loop antenna
@@ -137,6 +241,8 @@ Solder wires to proto PCB board for more stable connections, place into robust h
 
 
 # Step 3. Assemble RPi, tracking devices, and nest container
+
+![PCT_wiring_diagram](https://user-images.githubusercontent.com/22894897/158252273-c0f29409-758e-42ab-a7f9-9ffec5db2a84.png)
 
 ## Materials
 
