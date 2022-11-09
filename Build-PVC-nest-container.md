@@ -166,25 +166,89 @@ If a mount pops off of the container while drilling at this step, then rip off t
 
 * Full-face respirator, work gloves, ear muffs
 * Vice and workbench
-* ~14 cm lengths of 3in diameter PVC with circular entrance holes and beam breaker mounts
-* Multi-tool with semi-circular bit
+* ~14 cm length of 3in diameter PVC with a circular entrance hole, beam breaker mounts, and a back door
+* 3 in diameter PVC cap
 * Cordless drill
-* 5/64 in and 3/16 in drill bits
-* Small vice grips
-* Heavy duty wire cutters
-* 3/4 in hinges with 4 screw holes x 2
-* 2-28 x 3/8in long Phillips head screws x 8
-* M5 12mm long screws x 2 
-* Thin flexible wire (~ 2 - 4in long)
+* 9/64 in, 5/64 in and 3/32 in drill bits
 * Dremel with a cylindrical bit for grinding/smoothing
 * Pencil
-* Flexible cloth measuring tape
-* Flexible metal measuring tape
-* Small and large Phillips head screwdrivers
+* Flexible measuring tape
+* Eraser
+* P60 or other rough sandpaper
+* P220 or other fine sandpaper
+* Sink and soap
+* 2 pairs of beam breakers with 4 M3 screws 35mm long, M3 hex nuts, and small flat washers that fit M3 screws
+* Local setup of parental care tracking system on a Raspberry Pi connected to a display, mouse, and keyboard
 
 ## Methods
 
 5.1. Protect yourself with the respirator, work gloves, and ear muffs
 
+5.2. Place the nest container in the vice with the entrance hole facing straight up
 
+5.3. Use the pencil and measuring tape to mark 4 holes about 0.5 cm above and below the entrance hole. These can be used to secure the RFID antenna with cable ties if necessary
+
+5.4. Use the 9/64 in bit to drill these 4 holes
+
+5.5. Move the PVC piece around in the vice to mark holes to be drilled for airflow:
+
+   * Mark 2 columns 1 cm and 3 cm from the right edge of the door without hinges. Then mark rows 2 to 10 cm every 2cm from the top of the nest container
+
+   * Repeat for the left hinged edge of the back door, but skip the hole 3 cm across / 6 cm down or other holes if they interfere with the beam breaker mount
+
+   * Mark a horizontal line above the entrance hole, 2 cm from the top of the container, that connects the two 3 cm column lines at the very top of each. Along this line, mark columns from 1 to 10 cm every 1 cm
+
+5.6. Drill these holes for airflow using the 5/64 in bit (Drill on all “+” marks)
+
+5.7. Mark holes for attaching the temperature probe inside the nest container with a cable tie
+
+   * Mark a horizontal line 7 cm from the top of the container next to the right side of the door (no hinges), and mark 2 vertical lines at 1 cm and 2 cm over from this same side of the door
+
+5.8. Drill these holes on the “+” marks with the 9/64 in bit
+
+5.9. Shift the PVC container in the vice again so that the entrance hole faces straight up. Use the Dremel with the sanding bit to sand down an area shaped like an inverted funnel right above the top of the entrance hole. The wide side of the funnel should connect to the entrance hole. This is to create a smooth edge and a sloped area for the the thin wires of the RFID antenna that will sit in the entrance
+
+5.10. Shift the container in the vice to smooth sharp edges and burrs all over the inside and the outside with the Dremel and the sanding bit. Use the thin file to smooth areas that are hard to reach with the Dremel, Make sure to smooth down any sharp edges from the hinge screws poking inside the container with the Dremel
+
+5.11. Use the Dremel and the sanding bit to create a scuffed surface inside the nest container below the entrance. Make horizontal and vertical scuffed lines in this area. This is to create a slightly rough surface so the birds have some grip if they need to climb out (especially fledglings)
+
+5.12. Place the PVC cap in the vice with the bottom facing up. Mark 2 circles of holes for airflow:
+
+   * Mark 4 holes in each cardinal direction about 2 cm in from the outer edge. Then mark additional holes evenly spaced between these for 12 holes total
+
+   * Mark 4 holes in each cardinal direction about 4 cm in from the outer edge. Then mark additional holes evenly spaced between these for 8 holes total
+
+   * Mark 1 hole in the very center
+
+5.13. Drill these holes for airflow in the cap, which is where the birds should nest, using the 3/32 in bit
+
+5.14. Use the P60 or other rough sandpaper to smooth off sharp edges and burrs inside and outside of the cap
+
+5.15. Place the nest container back in the vice. Use the P220 or other fine sandpaper to sand all printed text on the surface of the container. The container should now be a uniform white color all over, aside from some scuffing marks from wear and tear
+
+5.16. Wash off all of the fine plastic residue with mild soap and water. Let the container dry for a few hours
+
+5.17. Test the beam breaker mounts to make sure the beam breakers communicate well. Attach the 2 pairs of beam breakers to the mounts with the M3 screws and hex nuts. Place 2 flat washers (or 1 if thicker) between the mount and the beam breaker on the hole for the screw, so that each beam breaker is evenly oriented while tightening the hex nuts
+
+5.18. Attach the beam breakers to the jumper cable harnesses (power, ground, data) while the Pi is powered off
+
+5.19. Turn on the display and the Pi, and open 2 terminal windows
+
+5.20. In one window, navigate to the tracking system software:
+
+   * `cd /home/pi/Desktop/ParentalCareTracking`
+
+5.21. Run the tracking system in this same terminal window:
+
+   * `bash Main.sh`
+
+5.22. In the second window, print the contents of the log for the current data to monitor sensor output:
+
+   * `tail -f /home/pi/logs/[name of log file for the given day]`
+
+5.23. Then move an object through the nest container entrance to confirm that the resulting beam breaks per each pair of beam breakers appears in the log file
+
+5.24. Turn off the Pi and display and disconnect the beam breakers
+
+5.25. Erase all pencil markings from the surface of the nest container
 
