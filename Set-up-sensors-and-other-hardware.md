@@ -1,71 +1,9 @@
 ![PCT_wiring_diagram](https://user-images.githubusercontent.com/22894897/158252273-c0f29409-758e-42ab-a7f9-9ffec5db2a84.png)
 
-# Step 1. Connect tracking devices to the Raspberry Pi
 
-## Materials
+# Step 2. Make a RFID loop antenna
 
-TKTK
-
-## Methods
-
-TKTK breadboard and test connections with multimeter
-Test code by running Main.sh and checking log
-Solder wires to proto PCB board for more stable connections, place into robust housing
-
-
-# Step 2. Build nest container
-
-## Materials
-
-* 3in diameter PVC pipe, TKTK in long 
-
-* Rounded 3in diameter PVC cap
-
-* 3D-printed roof
-
-* 1.5in diameter PVC pipe, TKTK in long 
-
-* Small hinges and screws (size range? TKTK)
-
-* Tools? TKTK 
-
-
-## Methods
-
-* Nest chamber: 
-
-   * 3in diameter PVC pipe, TKTK in long 
-
-      * A 1.5in diameter hole should be drilled into one side. Tools used? TKTK
-
-      * On the opposite end of this . Tools used? TKTK
-
-   * Rounded 3in diameter PVC cap that slides over the bottom of the PVC pipe (where nest should be built) 
-
-   * 3D-printed roof that fits into the top end of the PVC pipe (TO DO)
-
-   * 1.5in diameter PVC pipe, TKTK in long (tunnel entrance)
-
-*  
-
-
-# Step 3. Assemble RPi, tracking devices, and nest container
-
-## Materials
-
-TKTK
-
-## Methods
-
-TKTK
-
-
-
-# Additional protocols:
-
-## Make a RFID loop antenna
-
-### Literature and tutorials:
+## Literature and tutorials:
 
 * RFID perch antenna: Mason Youngblood (2019) A Raspberry Pi-based, RFID-equipped birdfeeder
 for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 25-32, DOI:
@@ -75,7 +13,7 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
 * [MakeTronica video tutorial](https://www.youtube.com/watch?v=MrDXfCmt4-U)
 
-### Tools and equipment
+## Materials:
 
 * 125kHz CognIoT RFID reader with 36 pins (can be purchased on [Tindie](https://www.tindie.com/products/CognIoT/125khz-rfid-reader-for-raspberry-pi/) or directly from the [CognIoT online store](https://cogniot.eu/wp/shop/)). You can contact CognIoT directly to order readers in bulk. Future versions of this RFID reader may be updated to fit on all 40 Rapsberry Pi 4 pins
 
@@ -105,8 +43,6 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
 * Soldering iron or station and a spool of solder (I used the side-mounted solder roller holder on an X-Tronic soldering iron station. Amazon ASIN B079VVHPPS)
 
-### Materials
-
 * Spool of 30 AWG enameled magnet wire. I used 8oz / 1606ft spools from Remington Industries (SKU 30SNSP.25)
 
 * Strip of thin cardboard a little longer than the diameter of the bobbin and no wider than 3/8in
@@ -119,11 +55,11 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
 * One 3-pin rectangular connector (1.50mm)(Digikey 0874390300)
 
-### Methods
+## Methods
 
-1. Tape the strip of cardboard around the bobbin. This will make the antenna easier to slide off the bobbin and onto the RFID antenna cap that fits into the tunnel entrance 
+2.1. Tape the strip of cardboard around the bobbin. This will make the antenna easier to slide off the bobbin and onto the RFID antenna cap that fits into the tunnel entrance 
 
-2. Use the [circuits.dk calculator](http://www.circuits.dk/calculator_multi_layer_aircore.htm) to calculate how the number of turns will be needed to make the antenna
+2.2. Use the [circuits.dk calculator](http://www.circuits.dk/calculator_multi_layer_aircore.htm) to calculate how the number of turns will be needed to make the antenna
 
    * Inductance: 770 uH
 
@@ -135,25 +71,25 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
    * The wire will need to be wrapped for at least 102 turns to make an antenna with the properties above. I recommend planning on 115 - 120 turns, which will allow for some extra length for tuning as needed
 
-3. Secure the free end of the magnet wire to the innermost edge of the RFID cap with a dab of hot glue. Leave a ~6in long end free to connect to a lead wire
+2.3. Secure the free end of the magnet wire to the innermost edge of the RFID cap with a dab of hot glue. Leave a ~6in long end free to connect to a lead wire
 
-4. Place the spool of magnet wire on the roller dispenser. Wind the free end of the wire around the cylindrical bobbin about 115 - 120 times, and make sure to keep each turn on top of the cardboard strip. The loop antenna needs to be narrow enough so that the 3D-printed cover can fit over it
+2.4. Place the spool of magnet wire on the roller dispenser. Wind the free end of the wire around the cylindrical bobbin about 115 - 120 times, and make sure to keep each turn on top of the cardboard strip. The loop antenna needs to be narrow enough so that the 3D-printed cover can fit over it
 
    * I used a counter on my phone to keep track of the number of turns
 
    * Upon reaching the total number of turns, unwind an extra length of wire from the spool that is ~6in long, and cut the wire with wire cutters
 
-5. Check the inductance of the antenna with the inductance meter. Set the Proster LCR inductance to 2mH, connect the positive and negative leads to the ends of the antenna, and check the reading in mH. You can remove turns as needed 
+2.5. Check the inductance of the antenna with the inductance meter. Set the Proster LCR inductance to 2mH, connect the positive and negative leads to the ends of the antenna, and check the reading in mH. You can remove turns as needed 
 
    * The inductance should fall within 770 ± 50 uH, but I found that an antenna with 115 - 120 turns and inductance of up to 890 uH detected PIT tags reliably at a distance of ~5 - 10mm. A previous antenna I made with 102 tight turns (no cardboard on the bobbin) yielded inductance readings of 720 - 727 uH and also detected tags well (but was very difficult to slip off the bobbin)
    
    * If the wire comes loose from the cylinder or the antenna needs to be wrapped again, the wire can be wrapped around another cylindrical object (like a pencil) and held in place with tape before rewrapping the antenna. Careful with tangles and knots in the wire, keep it as smooth as possible while rewrapping
 
-6. Slide the antenna off the bobbin and onto the inner cylinder of the 3D-printed RFID cap without letting it uncoil. Pull out the cardboard (it's ok if this tears), then secure the outer end of the antenna to the RFID cap with a dab of hot glue. Make sure to leave a ~6 in end for attaching a lead wire 
+2.6. Slide the antenna off the bobbin and onto the inner cylinder of the 3D-printed RFID cap without letting it uncoil. Pull out the cardboard (it's ok if this tears), then secure the outer end of the antenna to the RFID cap with a dab of hot glue. Make sure to leave a ~6 in end for attaching a lead wire 
 
-7. Burn about 1/4in or 1/2in of each loose end of the antenna with the lighter
+2.7. Burn about 1/4in or 1/2in of each loose end of the antenna with the lighter
 
-8. Solder the magnet wire to two strips of 24 gauge wires
+2.8. Solder the magnet wire to two strips of 24 gauge wires
 
    * Each insulated strand (1 green, 1 white) will be used to hold the 3-pin connector that will fit into the RFID reader. The magnet wire used to make the antenna is too thin to fit into this connector directly
 
@@ -161,7 +97,7 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
    * Wind each burned end of the magnet wire around one of the stripped 24 gauge wires before soldering
 
-9. Use the crimping tool to crimp leads into the 24–26-AWG terminals or crimp tins, then insert these terminals into the left and right slots of the 3-position 1.5mm connector (the middle slot will remain empty). This connector fits into the external antenna port on the RFID reader
+2.9. Use the crimping tool to crimp leads into the 24–26-AWG terminals or crimp tins, then insert these terminals into the left and right slots of the 3-position 1.5mm connector (the middle slot will remain empty). This connector fits into the external antenna port on the RFID reader
 
    * Use the wire strippers to strip a few millimeters of insulation of the loose ends of the 24 AWG leads
 
@@ -169,9 +105,9 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
 
    * The crimped terminals have a bump on one end. When inserting the terminals into the connector, hold these terminals upside down so that bump touches the bottom of the connector slot
 
-10. Protect the weaker and/or exposed joints of this setup (soldered joints, also the terminal ends of the lead wires) with heat shrink tubing. Select 3 lengths of heat shrink tubing. These can be cut down the middle and wrapped around the 2 soldered joints between the magnet and lead wires, and secured by applying heat with the heat gun or lighter. The same can be done for the ends of the lead wire that are inserted into the connector, as long as the heat shrink tubing catches the lip of the connector (to provide more stability).
+2.10. Protect the weaker and/or exposed joints of this setup (soldered joints, also the terminal ends of the lead wires) with heat shrink tubing. Select 3 lengths of heat shrink tubing. These can be cut down the middle and wrapped around the 2 soldered joints between the magnet and lead wires, and secured by applying heat with the heat gun or lighter. The same can be done for the ends of the lead wire that are inserted into the connector, as long as the heat shrink tubing catches the lip of the connector (to provide more stability).
 
-11. Test the antenna by plugging the connector into the external antenna port on the RFID reader. Make sure the Raspberry Pi is off when connecting or disconnecting antennas
+2.11. Test the antenna by plugging the connector into the external antenna port on the RFID reader. Make sure the Raspberry Pi is off when connecting or disconnecting antennas
 
    * Turn the Pi back on. The LED onboard the RFID reader should be red if it detects the connected antenna. If not, this LED will blink
 
@@ -182,3 +118,30 @@ for the remote monitoring of wild bird populations, Ringing & Migration, 34:1, 2
    * Pass a PIT tag over the antenna to see if the ID is printed to the log file. Keep an eye on the LED onboard the RFID reader. This should turn from red to green when a tag is detected
 
    * Test detection performance by passing the PIT tag over the antenna at different distances, orientations, and velocities 
+
+
+
+
+# Step TKTK. Connect tracking devices to the Raspberry Pi
+
+## Materials
+
+TKTK
+
+## Methods
+
+TKTK breadboard and test connections with multimeter
+Test code by running Main.sh and checking log
+Solder wires to proto PCB board for more stable connections, place into robust housing
+
+
+
+# Step 3. Assemble RPi, tracking devices, and nest container
+
+## Materials
+
+TKTK
+
+## Methods
+
+TKTK
