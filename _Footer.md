@@ -1,5 +1,5 @@
 <br>
-Abissmal
+<h1>Abissmal</h1>
 <br>
 
 ***
@@ -10,4 +10,4 @@ Abissmal
 * ## <a href="https://github.com/lastralab/Abissmal/wiki/4.-Set-up-sensors-and-other-hardware">4. Set up sensors and other hardware</a><br>
 * ## <a href="https://github.com/lastralab/Abissmal/wiki/5.-Troubleshooting">5. Troubleshooting</a><br>
 ***
-Authors: Grace Smith-Vidaurre & Tania Molina
+<h1>Authors: Grace Smith-Vidaurre & Tania Molina
