@@ -1,5 +1,4 @@
 <h1>Abissmal</h1>
-
 ***
 
 * ## <a href="https://github.com/lastralab/Abissmal/wiki/1.-Project-Management">1. Project Management</a><br>
