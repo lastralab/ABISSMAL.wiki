@@ -9,4 +9,4 @@
 * ## <a href="https://github.com/lastralab/Abissmal/wiki/5.--Usage-and-Troubleshooting">5. Usage and Troubleshooting</a><br>
 ***
 
-<h3>Authors: Grace Smith-Vidaurre & Tania Molina</h3>
+<pre>Authors: Grace Smith-Vidaurre & Tania Molina</pre>
